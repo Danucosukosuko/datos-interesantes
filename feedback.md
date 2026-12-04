@@ -3,7 +3,7 @@
 Fuente: Metricool (Instagram Reels, @explica.exe). Métricas tomadas en cada ejecución programada.
 Redes enlazadas: solo Instagram (sin TikTok ni YouTube).
 
-## Vídeos y métricas (actualizado 2026-11-26)
+## Vídeos y métricas (actualizado 2026-12-04)
 
 ### Instagram
 | Fecha | Tema | Categoría | Voz | Gancho (fotograma 0) | Views | Alcance | Likes | Coment. | Guard. | Compart. | T. medio (s) | View rate (>3 s) |
@@ -20,6 +20,7 @@ Redes enlazadas: solo Instagram (sin TikTok ni YouTube).
 | 2026-11-16 | ¿Por qué existen las estaciones? | espacio | **no** (prueba sin etiqueta de IA) | «EN ENERO ESTAMOS MÁS CERCA DEL SOL» | **16** ⚠️ | 12 | 2 | 1 | 0 | 0 | 7,3 | 42,9 % |
 | 2026-11-19 | ¿Por qué bostezamos? | cuerpo humano | no | «BOSTEZAS ANTES DE NACER» | 68 | 60 | 3 | 0 | 0 | 2 | 6,9 | 37,3 % |
 | 2026-11-22 | ¿Cómo funciona un medidor láser? (encargo de Pablo) | tecnología | sí | «MIDE CON LA VELOCIDAD DE LA LUZ» | **287** | 264 | 14 | 2 | 0 | 0 | 14,1 | 57,6 % |
+| 2026-11-29 | **NUEVO FORMATO 30 s (piloto)** ¿Por qué la cebolla te hace llorar? (cruzado) | cocina | sí | «LA CEBOLLA SE DEFIENDE» | 149 | 129 | 2 | 1 | 0 | 0 | 7,8 (≈ 26 % de 30 s) | 52,7 % |
 
 Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seguidores: 3.
 
@@ -35,9 +36,11 @@ Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seg
 | 2026-11-14 | ¿Qué son las estrellas fugaces? | no | 264 | 4 | 0 | 0 |
 | 2026-11-17 | ¿Cómo funciona un microondas? | no | 205 | 8 | 0 | 0 |
 | 2026-11-20 | ¿Cómo funciona una inteligencia artificial? | sí | **294** | 6 | 1 | 0 |
-| 2026-11-24 | ¿Qué es una superluna? | no | 271 (~40 h) | 6 | 0 | 0 | |
+| 2026-11-24 | ¿Qué es una superluna? | no | 276 | 7 | 0 | 0 |
+| 2026-11-29 | **NUEVO 30 s** ¿Por qué la cebolla te hace llorar? (cruzado) | sí | **528** | **36** | 0 | 1 |
 
-Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacías).
+Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacías, también el 4-dic).
+(Cifras de TikTok actualizadas el 4-dic: Luna 303, GPS 309, nuclear 1 524, nuclear 2 287, IA 296.)
 
 ### Comparaciones (pocos datos: solo anotaciones)
 - **Redes:** desde el GPS, TikTok reparte: nuclear 1 = 501 views en TikTok vs 142 en Instagram; nuclear 2 = 259 vs 130. TikTok ha salido de la «revisión» de cuenta nueva.
@@ -45,10 +48,29 @@ Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacía
 - **Serie en 2 partes:** la parte 2 retuvo más en Instagram (63,2 % y 13,2 s, el mejor view rate del canal) pero tuvo menos views en las dos redes (130 vs 142; 259 vs 501).
 - **Categorías (Instagram, t. medio):** física 12,4 s (2) · tecnología 9,8 s (4). naturaleza 13,4 s (1, otoño: 2 compartidos).
 
+### Formato antiguo (60 s) vs nuevo (30 s) — solo anotación (1 vídeo nuevo)
+| Red | Antiguo (media) | Nuevo: cebolla |
+|---|---|---|
+| Instagram views | 134 (12 vídeos; 196 sin los del frenazo 11-19 nov) | 149 |
+| Instagram t. medio / % visto | 11,1 s de 60 = 19 % | 7,8 s de 30 = 26 % |
+| Instagram view rate (>3 s) | 44 % | 52,7 % |
+| TikTok views | 302 (9 vídeos repartidos) | **528** (+75 %) |
+| TikTok likes/views | 2,8 % | **6,8 %** (récord) |
+| Compartidos+guardados / alcance (IG) | ~1 % | 0 % |
+Seguidores de Instagram: 3 (sin cambios; Metricool no da seguidores ganados por día).
+
 ### Créditos de voz (ElevenLabs)
 Noviembre: 8.986 / 9.500 (quedan 514).
+Diciembre: 0 / 9.500 gastados por las ejecuciones programadas (la del 4-dic no tuvo clave ELEVENLABS_API_KEY en el entorno).
 
 ## Conclusiones y decisiones
+
+### 2026-12-04 (ejecución programada; primer vídeo de la serie «ciencia de lo cotidiano» hecho por la tarea)
+- Piloto del nuevo formato (cebolla, 29-nov, 30 s, cruzado): TikTok 528 views y 36 likes (casi el doble de views que la media y el mejor % de likes del canal). Instagram 149 views, 52,7 % pasa de 3 s y se ve el 26 % del vídeo (antes ~19 %). Señal buena, aún 1 solo vídeo: solo se anota.
+- Aplicado hoy: escena única con suspense («¿DE QUÉ LADO CAERÁ?»), desenlace visual (media vuelta vs vuelta entera), cada giro de 45 grados de la tostada es una nota de la escala, subtítulos grandes en la franja inferior. Como la cebolla no tuvo compartidos, el texto apela a algo que le pasa a todo el mundo y pide enviárselo a alguien concreto.
+- Motor adaptado a 30 s (BEATS = 64), paleta ampliada, notas con altura («note:NN»/«pluck:NN»), subtítulos grandes, CRT suave y plantilla fija de portada (pregunta + lupa + escena). Los temas de 60 s salen idénticos (misma música, 60,0 s).
+- Tema: «¿Por qué la tostada cae siempre del lado de la mantequilla?» (física), SIN voz (no había clave de ElevenLabs), Instagram + TikTok (diciembre 2/20 con 11 ejecuciones por delante).
+- PROBLEMA: la sesión no tiene permiso de escritura en el repositorio (no se pudo subir el vídeo a la rama `videos` ni hacer push a main) → no se programó en Metricool; el vídeo, la portada, el texto y un parche con los cambios se enviaron a Pablo.
 
 ### 2026-11-28 (ejecución programada: noviembre 20/20 → solo feedback)
 - Sin cambios desde el 26-nov (Metricool no ha actualizado las cifras): superluna 271, IA 294 en TikTok; medidor láser 287 en Instagram.
