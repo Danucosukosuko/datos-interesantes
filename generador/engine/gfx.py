@@ -18,6 +18,27 @@ AMBER = (255, 192, 64)
 RED = (222, 52, 30)
 HOT = (255, 232, 170)  # solo para destellos
 
+# Paleta ampliada (formato de 30 s, «ciencia de lo cotidiano»): escenas a pantalla completa
+# con cielos degradados y más colores. Sin blanco puro.
+SKY1 = (86, 132, 214)     # azul de día (arriba)
+SKY2 = (150, 186, 236)    # azul claro (horizonte)
+SKY3 = (255, 196, 150)    # melocotón del amanecer/atardecer
+NIGHT = (18, 16, 40)      # azul noche (fondos y bandas de texto)
+NAVY = (34, 38, 82)
+PURPLE = (112, 70, 168)
+LILAC = (176, 140, 220)
+BLUE = (58, 110, 200)
+TEAL = (42, 160, 160)
+GREEN = (84, 176, 92)
+DGREEN = (40, 110, 66)
+PINK = (255, 104, 160)
+YELLOW = (255, 220, 70)
+CREAM = (255, 244, 220)   # el «blanco» de la casa (nunca blanco puro)
+WOOD = (150, 92, 52)
+DWOOD = (96, 56, 32)
+TILE = (226, 214, 196)
+SHADOW = (12, 10, 26)
+
 
 def lerp(a, b, t):
     return a + (b - a) * t
@@ -166,6 +187,38 @@ class Canvas:
                     self.rect(x + i * scale, y + j * scale, scale, scale, pal[c], a)
 
 
+def vgrad(c, y0, y1, col0, col1, x0=0, x1=None, steps=None):
+    """Degradado vertical pixel-art (en bandas de 2 px) entre y0 e y1."""
+    x1 = W if x1 is None else x1
+    n = int(y1 - y0)
+    for k in range(0, n, 2):
+        c.rect(x0, y0 + k, x1 - x0, 2, mix(col0, col1, k / max(1, n - 1)))
+
+
+def magnifier(c, x, y, s=2, glass=None):
+    """Icono fijo del canal: lupa pixel-art (12x12 celdas). (x, y) = esquina superior izquierda."""
+    rows = ["..####......",
+            ".#....#.....",
+            "#.oo...#....",
+            "#.o....#....",
+            "#......#....",
+            "#......#....",
+            ".#....#.....",
+            "..####.##...",
+            ".......###..",
+            "........###.",
+            ".........###",
+            "..........#."]
+    pal = {"#": CREAM, "o": CREAM}
+    for j, r in enumerate(rows):
+        for i, ch in enumerate(r):
+            if ch == "." and 1 <= j <= 6 and 1 <= i <= 6 and (i - 3.5) ** 2 + (j - 3.5) ** 2 < 9:
+                c.rect(x + i * s, y + j * s, s, s, glass or TEAL, a=0.55)
+    c.sprite(rows, x + s, y + s, {"#": SHADOW}, s)
+    c.sprite(rows, x, y, {"#": CREAM, "o": CREAM}, s)
+    c.sprite(["..........", "........#", ".......##", "......##.", ".....##.."], x + 7 * s, y + 7 * s, {"#": PINK}, s)
+
+
 # ---------- fondo de placa base ----------
 
 def make_board(seed=7):
@@ -224,15 +277,16 @@ class Board:
 # ---------- post CRT ----------
 
 class CRT:
-    def __init__(self):
+    def __init__(self, subtle=False):
+        """subtle=True (formato de 30 s): el CRT queda como un detalle (líneas suaves, viñeta ligera)."""
         yy = np.arange(OUT_H)[:, None]
         xx = np.arange(OUT_W)[None, :]
-        scan = np.where((yy % SCALE) >= SCALE - 2, 0.62, 1.0).astype(np.float32)
+        scan = np.where((yy % SCALE) >= SCALE - (1 if subtle else 2), 0.86 if subtle else 0.62, 1.0).astype(np.float32)
         nx = (xx / OUT_W - 0.5) * 2
         ny = (yy / OUT_H - 0.5) * 2
-        vig = np.clip(1.0 - 0.38 * (nx ** 2 * 0.9 + ny ** 2 * 0.55) ** 1.4, 0, 1).astype(np.float32)
+        vig = np.clip(1.0 - (0.2 if subtle else 0.38) * (nx ** 2 * 0.9 + ny ** 2 * 0.55) ** 1.4, 0, 1).astype(np.float32)
         self.mask = (scan * vig)[:, :, None]
-        self.shift = 3  # aberración cromática leve (px a resolución final)
+        self.shift = 2 if subtle else 3  # aberración cromática leve (px a resolución final)
 
     def apply(self, low):
         up = np.repeat(np.repeat(low, SCALE, 0), SCALE, 1)

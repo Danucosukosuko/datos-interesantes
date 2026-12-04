@@ -209,10 +209,12 @@ def _clean(word, font):
     return "".join(ch for ch in word.upper() if font.has(ch))
 
 
-def subs_from_words(words, until=116, max_words=4, max_chars=20):
+def subs_from_words(words, until=None, max_words=4, max_chars=20):
     """Convierte las palabras con tiempo en SUBS del karaoke: [(beat, "TEXTO", [beat de cada palabra])].
     Corta en trozos de pocas palabras y siempre tras un punto, interrogación o exclamación."""
     from . import font
+    if until is None:
+        until = audio.BEATS - (12 if audio.BEATS >= 128 else 6)   # sin subtítulos en el cierre del canal
     subs, cur, cur_b, cur_line = [], [], [], None
 
     def flush():

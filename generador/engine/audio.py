@@ -1,5 +1,6 @@
 """Chiptune sintetizado a mano con numpy: pulso con duty, triángulo de 4 bits,
-ruido LFSR tipo NES y batería por síntesis. 128 BPM, 32 compases = 60 s."""
+ruido LFSR tipo NES y batería por síntesis. 128 BPM, 32 compases = 60 s.
+Un tema puede definir BEATS = 64 (16 compases = 30 s): el motor llama a set_beats()."""
 import wave
 import numpy as np
 
@@ -8,6 +9,17 @@ BPM = 128
 BEATS = 128
 SPB = 60.0 / BPM * SR           # muestras por beat (no entero)
 TOTAL = int(round(BEATS * SPB))  # 2.646.000 = 60 s exactos
+
+
+def set_beats(n=128):
+    """Fija la duración del vídeo en beats (128 = 60 s, 64 = 30 s) para todo el motor."""
+    global BEATS, TOTAL
+    BEATS = int(n)
+    TOTAL = int(round(BEATS * SPB))
+
+
+def duration():
+    return BEATS * 60.0 / BPM
 
 
 def b2s(beat):
@@ -119,6 +131,21 @@ def crash():
 
 def sfx(kind):
     S = SR
+    if kind.startswith("note:") or kind.startswith("pluck:"):
+        # nota con altura: "note:72" (campanita) o "pluck:60" (pulso corto)
+        typ, m = kind.split(":"); m = float(m)
+        if typ == "note":
+            n = int(0.4 * S)
+            return (tri4(mtof(m), n) * 0.75 + pulse(mtof(m + 12), n, 0.125) * 0.25) * env(n, d=0.3)
+        n = int(0.16 * S)
+        return pulse(mtof(m), n, 0.25) * env(n, d=0.12)
+    if kind == "splat":
+        n = int(0.35 * S); t = np.arange(n) / S
+        body = np.sin(2 * np.pi * np.cumsum((140 * np.exp(-t * 18) + 45) / S)) * np.exp(-t * 12)
+        return (body + noise(n, 9000, rate_end=2500) * np.exp(-t * 14) * 0.8).astype(np.float32)
+    if kind == "slide":
+        n = int(0.22 * S); t = np.arange(n) / S
+        return (noise(n, 6000, rate_end=12000) * np.sin(np.pi * t / t[-1]) * 0.5).astype(np.float32)
     if kind == "blip":
         n = int(0.07 * S); return pulse(mtof(84), n, 0.25) * env(n, d=0.06)
     if kind == "blip_up":
@@ -170,7 +197,15 @@ def sfx(kind):
     raise ValueError(kind)
 
 
-SFX_GAIN = {"tick": 0.25, "blip": 0.2, "whoosh": 0.35, "bit1": 0.2, "bit0": 0.2}
+SFX_GAIN = {"tick": 0.25, "blip": 0.2, "whoosh": 0.35, "bit1": 0.2, "bit0": 0.2, "slide": 0.3}
+
+
+def sfx_gain(kind):
+    if kind.startswith("note:"):
+        return 0.34
+    if kind.startswith("pluck:"):
+        return 0.26
+    return SFX_GAIN.get(kind, 0.32)
 
 # ---------- composición ----------
 
@@ -193,18 +228,24 @@ def compose(seed=1, key=57):
     progA = progA_opts[int(rng.integers(len(progA_opts)))]
     progB = progB_opts[int(rng.integers(len(progB_opts)))]
 
+    NB = BEATS // 4                      # 32 compases (60 s) o 16 (30 s)
+    LAST = NB - 1
+    if NB >= 32:
+        cuts = (4, 12, 20, 28)             # intro | A | B | A2 | outro (como siempre)
+    else:
+        cuts = (1, 5, 9, 14)               # 30 s: arranca ya con ritmo; outro de 2 compases (beats 56-64)
     bars = []  # (bar, root_semis, quality, section)
-    for b in range(32):
-        if b < 4:
+    for b in range(NB):
+        if b < cuts[0]:
             sec = "intro"; ch = progA[b % 4]
-        elif b < 12:
+        elif b < cuts[1]:
             sec = "A"; ch = progA[b % 4]
-        elif b < 20:
+        elif b < cuts[2]:
             sec = "B"; ch = progB[b % 4]
-        elif b < 28:
+        elif b < cuts[3]:
             sec = "A2"; ch = progA[b % 4]
         else:
-            sec = "outro"; ch = progA[b % 4] if b < 31 else (0, "m")
+            sec = "outro"; ch = progA[b % 4] if b < LAST else (0, "m")
         bars.append((b, ch[0], ch[1], sec))
 
     lead, arp, bass, drum = Track(), Track(), Track(), Track()
@@ -234,18 +275,18 @@ def compose(seed=1, key=57):
         # bajo: triángulo 4 bits, corcheas raíz/octava
         for e in range(8):
             m = key - 12 + root + (12 if e % 2 else 0)
-            if sec == "outro" and b == 31 and e > 1:
+            if sec == "outro" and b == LAST and e > 1:
                 break
             n = int(SPB / 2 * 0.9)
             bass.add(beat0 + e / 2, tri4(mtof(m), n) * env(n, d=0.25, s=0.6, r=0.01), 0.55)
         # arpegio: pulso duty 12.5 %, semicorcheas
-        if sec != "intro" or b >= 2:
+        if sec != "intro" or b >= 2 or NB < 32:
             for e in range(16):
                 m = key + 12 + ct[e % 3] + (12 if (e // 3) % 2 else 0)
                 n = int(SPB / 4 * 0.8)
                 arp.add(beat0 + e / 4, pulse(mtof(m), n, 0.125) * env(n, d=0.08), 0.12)
         # melodía
-        if sec in ("A", "B", "A2") or (sec == "outro" and b < 31):
+        if sec in ("A", "B", "A2") or (sec == "outro" and b < LAST):
             if sec == "B":
                 mot = motifs[2] if b % 2 == 0 else motifs[1]
             else:
@@ -258,25 +299,25 @@ def compose(seed=1, key=57):
                 n = int(SPB / 2 * du * 0.92)
                 vib = pulse(mtof(m), n, duty)
                 lead.add(beat0 + on / 2, vib * env(n, a=0.004, d=0.35, s=0.5, r=0.02), 0.22)
-        if sec == "outro" and b == 31:
+        if sec == "outro" and b == LAST:
             n = int(SPB * 3)
             lead.add(beat0, pulse(mtof(key + 24), n, 0.25) * env(n, d=1.2, s=0.4, r=0.3), 0.22)
         # batería: bombo a negras (muy marcado), caja en 2 y 4, charles a corcheas
         for k in range(4):
-            if sec == "outro" and b == 31 and k > 0:
+            if sec == "outro" and b == LAST and k > 0:
                 break
             drum.add(beat0 + k, K, 0.9)
             if k in (1, 3) and sec != "intro":
                 drum.add(beat0 + k, S_, 0.45)
-            if sec == "intro" and k == 3 and b == 3:
+            if sec == "intro" and k == 3 and b == cuts[0] - 1 and NB >= 32:
                 for f in range(4):
                     drum.add(beat0 + 3 + f / 4, S_, 0.25 + f * 0.08)
         for e in range(8):
-            if sec == "outro" and b == 31:
+            if sec == "outro" and b == LAST:
                 break
             openh = sec in ("B", "A2") and e % 2 == 1
             drum.add(beat0 + e / 2, Ho if openh else Hc, 0.18 if openh else 0.22)
-        if b in (4, 12, 20, 28):
+        if b in cuts:
             drum.add(beat0, C, 0.22)
 
     mus = lead.buf + arp.buf + bass.buf + drum.buf
@@ -287,7 +328,7 @@ def render(sfx_list, path, seed=1, key=57, voice_lines=None, voice_buf=None):
     mus = compose(seed, key)
     fx = Track()
     for beat, kind in sfx_list:
-        fx.add(beat, sfx(kind), SFX_GAIN.get(kind, 0.32))
+        fx.add(beat, sfx(kind), sfx_gain(kind))
     if voice_buf is None and voice_lines:
         from . import voice
         voice_buf, _ = voice.track(voice_lines)
