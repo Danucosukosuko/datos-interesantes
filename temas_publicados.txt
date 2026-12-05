@@ -17,4 +17,4 @@
 2026-11-22 | ¿Cómo funciona un medidor láser de distancia? | tecnología | instagram | con voz
 2026-11-24 | ¿Qué es una superluna? | espacio | tiktok | sin voz
 2026-11-29 | ¿Por qué la cebolla te hace llorar? | cocina | instagram+tiktok | con voz | 30 s
-2026-12-04 | ¿Por qué la tostada cae siempre del lado de la mantequilla? | física | instagram+tiktok (pendiente de publicar a mano) | sin voz | 30 s
+2026-12-05 | ¿Por qué la tostada cae siempre del lado de la mantequilla? | física | instagram+tiktok | sin voz | 30 s (hecho el 4-dic, programado el 5-dic 18:00)

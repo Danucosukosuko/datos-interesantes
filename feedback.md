@@ -65,6 +65,11 @@ Diciembre: 0 / 9.500 gastados por las ejecuciones programadas (la del 4-dic no t
 
 ## Conclusiones y decisiones
 
+### 2026-12-05 (en el chat, con Pablo)
+- Aplicado el parche del 4-dic (motor a 30 s + feedback) en main.
+- Vídeo de la tostada renderizado de nuevo (30,0 s) y programado hoy 5-dic a las 18:00 en Instagram + TikTok, sin voz. Diciembre: 2/20.
+- Sigue sin haber ELEVENLABS_API_KEY en el entorno: sin ella, los vídeos salen sin voz.
+
 ### 2026-12-04 (ejecución programada; primer vídeo de la serie «ciencia de lo cotidiano» hecho por la tarea)
 - Piloto del nuevo formato (cebolla, 29-nov, 30 s, cruzado): TikTok 528 views y 36 likes (casi el doble de views que la media y el mejor % de likes del canal). Instagram 149 views, 52,7 % pasa de 3 s y se ve el 26 % del vídeo (antes ~19 %). Señal buena, aún 1 solo vídeo: solo se anota.
 - Aplicado hoy: escena única con suspense («¿DE QUÉ LADO CAERÁ?»), desenlace visual (media vuelta vs vuelta entera), cada giro de 45 grados de la tostada es una nota de la escala, subtítulos grandes en la franja inferior. Como la cebolla no tuvo compartidos, el texto apela a algo que le pasa a todo el mundo y pide enviárselo a alguien concreto.
