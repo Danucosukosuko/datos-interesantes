@@ -139,6 +139,15 @@ def sfx(kind):
             return (tri4(mtof(m), n) * 0.75 + pulse(mtof(m + 12), n, 0.125) * 0.25) * env(n, d=0.3)
         n = int(0.16 * S)
         return pulse(mtof(m), n, 0.25) * env(n, d=0.12)
+    if kind == "sea":
+        # ola/«shhh» de caracola: ruido grave que crece y se va (1,6 s)
+        n = int(1.6 * S); t = np.arange(n) / S
+        sw = np.sin(np.pi * t / t[-1]) ** 2
+        return ((noise(n, 2600) * 0.7 + noise(n, 9000) * sw * 0.35) * sw * 0.8).astype(np.float32)
+    if kind == "hum":
+        # zumbido de nevera (0,8 s)
+        n = int(0.8 * S); t = np.arange(n) / S
+        return ((tri4(98.0, n) * 0.6 + pulse(196.0, n, 0.125) * 0.15) * np.sin(np.pi * t / t[-1]) * 0.8).astype(np.float32)
     if kind == "splat":
         n = int(0.35 * S); t = np.arange(n) / S
         body = np.sin(2 * np.pi * np.cumsum((140 * np.exp(-t * 18) + 45) / S)) * np.exp(-t * 12)
@@ -197,7 +206,7 @@ def sfx(kind):
     raise ValueError(kind)
 
 
-SFX_GAIN = {"tick": 0.25, "blip": 0.2, "whoosh": 0.35, "bit1": 0.2, "bit0": 0.2, "slide": 0.3}
+SFX_GAIN = {"sea": 0.42, "hum": 0.3, "tick": 0.25, "blip": 0.2, "whoosh": 0.35, "bit1": 0.2, "bit0": 0.2, "slide": 0.3}
 
 
 def sfx_gain(kind):
