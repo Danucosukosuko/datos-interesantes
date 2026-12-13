@@ -18,4 +18,4 @@
 2026-11-24 | ¿Qué es una superluna? | espacio | tiktok | sin voz
 2026-11-29 | ¿Por qué la cebolla te hace llorar? | cocina | instagram+tiktok | con voz | 30 s
 2026-12-05 | ¿Por qué la tostada cae siempre del lado de la mantequilla? | física | instagram+tiktok | sin voz | 30 s (hecho el 4-dic, programado el 5-dic 18:00)
-2026-12-11 | ¿Por qué suena el mar dentro de una caracola? | sonido | instagram+tiktok (pendiente: subir a mano) | sin voz | 30 s
+2026-12-13 | ¿Por qué suena el mar dentro de una caracola? | sonido | instagram+tiktok | sin voz | 30 s (hecho el 11-dic, programado el 13-dic 18:00)
