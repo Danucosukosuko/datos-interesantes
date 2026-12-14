@@ -3,7 +3,7 @@
 Fuente: Metricool (Instagram Reels, @explica.exe). Métricas tomadas en cada ejecución programada.
 Redes enlazadas: solo Instagram (sin TikTok ni YouTube).
 
-## Vídeos y métricas (actualizado 2026-12-11)
+## Vídeos y métricas (actualizado 2026-12-14)
 
 ### Instagram
 | Fecha | Tema | Categoría | Voz | Gancho (fotograma 0) | Views | Alcance | Likes | Coment. | Guard. | Compart. | T. medio (s) | View rate (>3 s) |
@@ -22,6 +22,8 @@ Redes enlazadas: solo Instagram (sin TikTok ni YouTube).
 | 2026-11-22 | ¿Cómo funciona un medidor láser? (encargo de Pablo) | tecnología | sí | «MIDE CON LA VELOCIDAD DE LA LUZ» | **287** | 264 | 14 | 2 | 0 | 0 | 14,1 | 57,6 % |
 | 2026-11-29 | **NUEVO FORMATO 30 s (piloto)** ¿Por qué la cebolla te hace llorar? (cruzado) | cocina | sí | «LA CEBOLLA SE DEFIENDE» | 151 | 130 | 2 | 1 | 0 | 0 | 7,8 (≈ 26 % de 30 s) | 53,1 % |
 | 2026-12-05 | **NUEVO 30 s** ¿Por qué la tostada cae del lado de la mantequilla? (cruzado) | física | no | «¿DE QUÉ LADO CAERÁ?» | **1.319** | **1.171** | 15 | 2 | 0 | 0 | 11,9 (**≈ 40 %** de 30 s) | 62,9 % |
+| 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | sonido | no | «¿SE OYE EL MAR?» | sin datos aún | | | | | | | |
+| 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | física | no | «¿SE VAN A EMPAÑAR?» | programado 18:00 | | | | | | | |
 
 Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seguidores: 3.
 
@@ -39,7 +41,9 @@ Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seg
 | 2026-11-20 | ¿Cómo funciona una inteligencia artificial? | sí | **294** | 6 | 1 | 0 |
 | 2026-11-24 | ¿Qué es una superluna? | no | 276 | 7 | 0 | 0 |
 | 2026-11-29 | **NUEVO 30 s** ¿Por qué la cebolla te hace llorar? (cruzado) | sí | **529** | **36** | 0 | 1 |
-| 2026-12-05 | **NUEVO 30 s** ¿Por qué la tostada cae del lado de la mantequilla? (cruzado) | no | 179 | 11 | 2 | 0 |
+| 2026-12-05 | **NUEVO 30 s** ¿Por qué la tostada cae del lado de la mantequilla? (cruzado) | no | 182 | 11 | 2 | 0 |
+| 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | no | sin datos aún | | | |
+| 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | no | programado 18:00 | | | |
 
 Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacías, también el 4-dic).
 (Cifras de TikTok actualizadas el 4-dic: Luna 303, GPS 309, nuclear 1 524, nuclear 2 287, IA 296.)
@@ -74,9 +78,15 @@ Seguidores de Instagram: 3 (sin cambios; Metricool no da seguidores ganados por 
 
 ### Créditos de voz (ElevenLabs)
 Noviembre: 8.986 / 9.500 (quedan 514).
-Diciembre: 0 / 9.500 gastados (las ejecuciones del 4 y el 11-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
+Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11 y 14-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
 
 ## Conclusiones y decisiones
+
+### 2026-12-14 (ejecución programada)
+- Datos: Instagram sin cambios (tostada 1.319 views, 40 % del vídeo visto; cebolla 151). TikTok: tostada 182, cebolla 530. La caracola (13-dic) aún no tiene datos en Metricool. Seguidores de Instagram: 3; el alcance diario de la cuenta solo sube el día de cada vídeo (1.151 el 5-dic, 0-19 el resto). Metricool sigue sin dar tiempo medio ni % visto completo de TikTok. Con 3 vídeos nuevos (2 con datos), solo se anota.
+- Se aplica la receta de la tostada (pregunta con suspense + algo que le pasa a todo el mundo): «¿Por qué se empañan las gafas al entrar en casa?» (física, invierno; ola de frío esta semana en España). Gancho «¿SE VAN A EMPAÑAR?», cuenta atrás 3-2-1 antes del desenlace, cada paso en la nieve y cada gotita es una nota. Desenlace «¡ESTABA EN EL AIRE!».
+- Para dar motivos para seguir/compartir: el texto apela a «tu amigo de las gafas» y el primer comentario es SÍ/NO.
+- El push a GitHub vuelve a funcionar: vídeo subido a la rama `videos` y programado en Metricool (18:00, Instagram + TikTok, sin voz). Diciembre: 6/20.
 
 ### 2026-12-11 (ejecución programada)
 - La tostada (escena única con suspense, «¿DE QUÉ LADO CAERÁ?», sin voz) es el mejor vídeo del canal en Instagram: 1.319 views, 40 % del vídeo visto de media y 63 % pasa de 3 s. En TikTok, en cambio, 179 (la cebolla, con voz, 529). Con 2 vídeos nuevos solo se anota, pero la señal en Instagram es clara: pregunta con suspense + situación que le pasa a todo el mundo.
