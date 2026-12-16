@@ -1,9 +1,9 @@
 # Feedback de los vídeos
 
 Fuente: Metricool (Instagram Reels, @explica.exe). Métricas tomadas en cada ejecución programada.
-Redes enlazadas: solo Instagram (sin TikTok ni YouTube).
+Redes enlazadas: Instagram y TikTok.
 
-## Vídeos y métricas (actualizado 2026-12-14)
+## Vídeos y métricas (actualizado 2026-12-16)
 
 ### Instagram
 | Fecha | Tema | Categoría | Voz | Gancho (fotograma 0) | Views | Alcance | Likes | Coment. | Guard. | Compart. | T. medio (s) | View rate (>3 s) |
@@ -22,8 +22,9 @@ Redes enlazadas: solo Instagram (sin TikTok ni YouTube).
 | 2026-11-22 | ¿Cómo funciona un medidor láser? (encargo de Pablo) | tecnología | sí | «MIDE CON LA VELOCIDAD DE LA LUZ» | **287** | 264 | 14 | 2 | 0 | 0 | 14,1 | 57,6 % |
 | 2026-11-29 | **NUEVO FORMATO 30 s (piloto)** ¿Por qué la cebolla te hace llorar? (cruzado) | cocina | sí | «LA CEBOLLA SE DEFIENDE» | 151 | 130 | 2 | 1 | 0 | 0 | 7,8 (≈ 26 % de 30 s) | 53,1 % |
 | 2026-12-05 | **NUEVO 30 s** ¿Por qué la tostada cae del lado de la mantequilla? (cruzado) | física | no | «¿DE QUÉ LADO CAERÁ?» | **1.319** | **1.171** | 15 | 2 | 0 | 0 | 11,9 (**≈ 40 %** de 30 s) | 62,9 % |
-| 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | sonido | no | «¿SE OYE EL MAR?» | sin datos aún | | | | | | | |
-| 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | física | no | «¿SE VAN A EMPAÑAR?» | programado 18:00 | | | | | | | |
+| 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | sonido | no | «¿SE OYE EL MAR?» | 135 | 123 | 3 | 1 | 0 | 0 | 8,4 (≈ 28 %) | 54,5 % |
+| 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | física | no | «¿SE VAN A EMPAÑAR?» | 115 | 106 | 2 | 1 | 0 | 0 | 4,2 (**≈ 14 %** ⚠️) | 32,7 % |
+| 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | sonido | no | «¿SE VA A DERRAMAR?» | programado 18:00 | | | | | | | |
 
 Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seguidores: 3.
 
@@ -42,8 +43,9 @@ Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seg
 | 2026-11-24 | ¿Qué es una superluna? | no | 276 | 7 | 0 | 0 |
 | 2026-11-29 | **NUEVO 30 s** ¿Por qué la cebolla te hace llorar? (cruzado) | sí | **529** | **36** | 0 | 1 |
 | 2026-12-05 | **NUEVO 30 s** ¿Por qué la tostada cae del lado de la mantequilla? (cruzado) | no | 182 | 11 | 2 | 0 |
-| 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | no | sin datos aún | | | |
-| 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | no | programado 18:00 | | | |
+| 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | no | **796** (récord de TikTok) | 15 | 0 | 0 |
+| 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | no | 87 | 1 | 0 | 0 |
+| 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | no | programado 18:00 | | | |
 
 Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacías, también el 4-dic).
 (Cifras de TikTok actualizadas el 4-dic: Luna 303, GPS 309, nuclear 1 524, nuclear 2 287, IA 296.)
@@ -53,6 +55,16 @@ Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacía
 - **Con voz vs sin voz (Instagram):** con voz (4) 12,8 s y 54,3 % pasan de 3 s; sin voz (3) 8,6 s y 29,8 %. Los 3 sin voz además tenían el gancho viejo: no se puede separar el efecto.
 - **Serie en 2 partes:** la parte 2 retuvo más en Instagram (63,2 % y 13,2 s, el mejor view rate del canal) pero tuvo menos views en las dos redes (130 vs 142; 259 vs 501).
 - **Categorías (Instagram, t. medio):** física 12,4 s (2) · tecnología 9,8 s (4). naturaleza 13,4 s (1, otoño: 2 compartidos).
+
+### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-16 (4 vídeos nuevos con datos)
+| Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas |
+|---|---|---|---|---|---|---|
+| Instagram views | 134 | 430 (mediana 143) | 151 | 1.319 | 135 | 115 |
+| Instagram % visto | 19 % (11,2 s) | **27 %** (8,1 s) | 26 % | 40 % | 28 % | 14 % |
+| Instagram view rate (>3 s) | 46 % | 51 % | 53 % | 63 % | 55 % | 33 % |
+| Guardados+compartidos (IG) | ~1 % del alcance | 0 | 0 | 0 | 0 | 0 |
+| TikTok views | 306 (sin el cielo) | 399 | 530 | 182 | **796** | 87 |
+Seguidores de Instagram: 3. Las cifras de las gafas son de las primeras ~40 h.
 
 ### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-11 (2 vídeos nuevos: solo anotación)
 | Red | Antiguo (media) | Cebolla (29-nov) | Tostada (5-dic) |
@@ -78,9 +90,20 @@ Seguidores de Instagram: 3 (sin cambios; Metricool no da seguidores ganados por 
 
 ### Créditos de voz (ElevenLabs)
 Noviembre: 8.986 / 9.500 (quedan 514).
-Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11 y 14-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
+Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14 y 16-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
 
 ## Conclusiones y decisiones
+
+### 2026-12-16 (ejecución programada)
+- Primera comparación con 4 vídeos de 30 s: se ve más parte del vídeo (27 % frente a 19 %) y pasan de 3 s algo más (51 % frente a 46 %), pero la media de views la sube solo la tostada; sin ella, Instagram sigue en ~135.
+- Cada red premia cosas distintas: la tostada ganó en Instagram (1.319) y la caracola en TikTok (796, récord). Son pocos vídeos: es una pista, no una regla.
+- Las gafas flojean en las dos redes (14 % visto, 33 % pasa de 3 s). Hipótesis: arranque quieto (una cara mirando a cámara) y el desenlace ya se imagina. En la tostada algo se movía hacia el desenlace desde el fotograma 0.
+- Sigue habiendo 0 guardados/compartidos y 3 seguidores: falta un motivo para participar.
+- Hoy: «¿Por qué el agua suena cada vez más aguda al llenar una botella?» (sonido). Se adelanta en la lista porque une lo mejor de las dos: acción con suspense desde el fotograma 0 (el agua ya sube) y sonido protagonista. Se salta el vaho (demasiado parecido a las gafas). Novedad: un reto para participar («cierra los ojos, ¿cuándo cierro el grifo?») con la pantalla a oscuras.
+- A vigilar: si el tramo a oscuras (segundos 20-24) hace que la gente se vaya o que se quede y comente.
+- Motor: sonidos propios por tema (audio.CUSTOM), ruido resonante (el chorro sube de tono con la fórmula real de la columna de aire) y MUSIC_DUCK para bajar la música cuando el sonido es lo importante.
+- Instagram + TikTok, sin voz (sin clave de ElevenLabs). Diciembre: 8/20; quedan 6 ejecuciones.
+- Próximas ideas con fecha: burbujas en fila (cava, 28 o 30-dic) y polvorón (21 o 23-dic).
 
 ### 2026-12-14 (ejecución programada)
 - Datos: Instagram sin cambios (tostada 1.319 views, 40 % del vídeo visto; cebolla 151). TikTok: tostada 182, cebolla 530. La caracola (13-dic) aún no tiene datos en Metricool. Seguidores de Instagram: 3; el alcance diario de la cuenta solo sube el día de cada vídeo (1.151 el 5-dic, 0-19 el resto). Metricool sigue sin dar tiempo medio ni % visto completo de TikTok. Con 3 vídeos nuevos (2 con datos), solo se anota.

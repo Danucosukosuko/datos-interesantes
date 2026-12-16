@@ -129,8 +129,31 @@ def crash():
 
 # ---------- efectos de sonido (SFX) ----------
 
+CUSTOM = {}   # sonidos propios de un tema: CUSTOM["nombre"] = (función() -> muestras, ganancia)
+
+
+def resonant_noise(freqs, q=0.9965, seed=5):
+    """Ruido filtrado por una resonancia de frecuencia variable (Hz por muestra): agua llenando un hueco."""
+    n = len(freqs)
+    x = np.random.default_rng(seed).normal(0, 1, n)
+    a1 = (2 * q * np.cos(2 * np.pi * np.asarray(freqs) / SR)).tolist()
+    xs = x.tolist(); out = [0.0] * n
+    y1 = y2 = 0.0; a2 = q * q
+    for i in range(n):
+        y = xs[i] + a1[i] * y1 - a2 * y2
+        out[i] = y; y2 = y1; y1 = y
+    out = np.array(out)
+    # nivel constante aunque cambie la frecuencia
+    w = SR // 20
+    rms = np.sqrt(np.convolve(out * out, np.ones(w) / w, "same")) + 1e-6
+    out = out / np.maximum(rms, rms.max() * 0.02)
+    return (np.tanh(out * 0.35) * 0.9 + x * 0.05).astype(np.float32)
+
+
 def sfx(kind):
     S = SR
+    if kind in CUSTOM:
+        return CUSTOM[kind][0]()
     if kind.startswith("note:") or kind.startswith("pluck:"):
         # nota con altura: "note:72" (campanita) o "pluck:60" (pulso corto)
         typ, m = kind.split(":"); m = float(m)
@@ -210,6 +233,8 @@ SFX_GAIN = {"sea": 0.42, "hum": 0.3, "tick": 0.25, "blip": 0.2, "whoosh": 0.35, 
 
 
 def sfx_gain(kind):
+    if kind in CUSTOM:
+        return CUSTOM[kind][1]
     if kind.startswith("note:"):
         return 0.34
     if kind.startswith("pluck:"):
@@ -333,8 +358,15 @@ def compose(seed=1, key=57):
     return mus
 
 
-def render(sfx_list, path, seed=1, key=57, voice_lines=None, voice_buf=None):
+def render(sfx_list, path, seed=1, key=57, voice_lines=None, voice_buf=None, duck=None):
+    """duck: [(beat0, beat1, ganancia)] tramos en los que la música baja para que se oiga un sonido."""
     mus = compose(seed, key)
+    if duck:
+        g = np.ones(len(mus), np.float32)
+        for b0, b1, k in duck:
+            g[b2s(b0):b2s(b1)] = k
+        w = SR // 8
+        mus = mus * np.convolve(np.pad(g, w, "edge"), np.ones(w) / w, "same")[w:-w]
     fx = Track()
     for beat, kind in sfx_list:
         fx.add(beat, sfx(kind), sfx_gain(kind))

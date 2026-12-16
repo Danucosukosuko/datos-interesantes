@@ -37,7 +37,8 @@ class Video:
         self.sfx = sorted(topic.SFX, key=lambda s: s[0])
         self.sfx_beats = np.array([s[0] for s in self.sfx], np.float32)
         self.sfx_w = np.array([0.4 if k in ("tick", "blip", "bit0", "bit1") else
-                               (0.25 if k.startswith(("note:", "pluck:")) or k == "slide" else 1.0)
+                               (0.25 if k.startswith(("note:", "pluck:")) or k == "slide"
+                                or k in audio.CUSTOM else 1.0)
                                for _, k in self.sfx], np.float32)
 
     # ---------- utilidades de timeline ----------
@@ -229,7 +230,7 @@ class Video:
 
     def render(self, out_mp4, wav_path):
         audio.render(self.sfx, wav_path, getattr(self.T, "MUSIC_SEED", 1), getattr(self.T, "MUSIC_KEY", 57),
-                     getattr(self.T, "VOICE", None), self.voice_buf)
+                     getattr(self.T, "VOICE", None), self.voice_buf, getattr(self.T, "MUSIC_DUCK", None))
         cmd = ["ffmpeg", "-y", "-loglevel", "error",
                "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{OUT_W}x{OUT_H}", "-r", str(FPS), "-i", "-",
                "-i", wav_path,
