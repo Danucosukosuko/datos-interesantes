@@ -92,6 +92,23 @@ Seguidores de Instagram: 3 (sin cambios; Metricool no da seguidores ganados por 
 Noviembre: 8.986 / 9.500 (quedan 514).
 Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14 y 16-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
 
+## CALENDARIO NAVIDEÑO (decisión de Pablo en el chat, 17-dic-2026) — MANDA SOBRE LA LISTA DE TEMAS
+Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecución hace el tema de SU fecha (si una falla, no se recupera: se sigue con la fecha del día).
+| Fecha | Tema | Gancho | Idea, sonido y desenlace |
+|---|---|---|---|
+| V 18-dic | ¿Por qué cruje la nieve al pisarla? (sonido) | «¿CRUJIRÁ?» | Plaza de noche con árbol y luces; cada pisada, un crujido; dentro, los cristales de hielo que se rompen |
+| L 21-dic | ¿Qué probabilidad hay de que te toque el Gordo? (matemáticas; sorteo el 22) | «¿TE TOCARÁ?» | Bombo y bolas que caen como notas; comparar 1 entre 100.000 con algo cotidiano. Solo divulgar: no animar a jugar |
+| X 23-dic | ¿Por qué el polvorón se deshace en la boca? (cocina) | «¿SE ROMPERÁ?» | Se aprieta el polvorón con la mano, suspense y migas |
+| V 25-dic | ¿Por qué se funde una bombilla del árbol y se apagan todas? (tecnología) | «¿SE APAGARÁN TODAS?» | Salón de noche; una parpadea, clac, a oscuras; se busca la culpable y vuelve la luz con melodía (villancico de dominio público). Aclarar que pasa en las guirnaldas en serie y que muchas modernas lo evitan |
+| L 28-dic | ¿Por qué se pone roja la nariz con el frío? (cuerpo humano) | «¿SE PONDRÁ ROJA?» | Termómetro que baja; un reno original (no dibujar a Rudolph ni otro personaje conocido) |
+| X 30-dic | ¿Por qué las burbujas del cava suben en fila? (cocina) | «¿DE DÓNDE SALEN?» | Copa y uvas; cada burbuja, una nota; cuenta atrás de Nochevieja |
+| V 1-ene | ¿Por qué los fuegos artificiales son de colores? (química) | «¿DE QUÉ COLOR SERÁ?» | Cielo de Año Nuevo; cada color, un metal. No explicar cómo se fabrican |
+| L 4-ene | ¿Por qué sube la masa del roscón? (cocina; Reyes) | «¿SUBIRÁ?» | El roscón crece en el horno; desenlace: sale el haba |
+- Estilo: poner `XMAS = True` en el tema (portada con guirnalda y gorro en la lupa, cascabeles en la música y cierre con nieve) y usar en las escenas `gfx.xmas_garland(c, b)`, `gfx.xmas_snow(c, b)` y ambiente navideño (árbol, luces, nieve, regalos).
+- Texto: una línea navideña y cercana («🎄 Serie de Navidad»). El resto de reglas (datos verificados con WebSearch, 5 hashtags, límites) no cambian.
+- Límite: 8/20 usadas el 17-dic + 6 ejecuciones × 2 redes = 20/20 justas en diciembre.
+- Después del 4-ene se vuelve a la lista normal, sin XMAS.
+
 ## Conclusiones y decisiones
 
 ### 2026-12-16 (ejecución programada)

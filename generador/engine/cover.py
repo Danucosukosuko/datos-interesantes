@@ -43,8 +43,12 @@ def render_cover_serie(topic, path):
     for k, ln in enumerate(lines):
         c.text(ln, 90, y, gfx.YELLOW if k == accent else gfx.CREAM, 3, "center")
         y += 30
-    # icono fijo del canal: lupa, centrada bajo la franja
-    gfx.magnifier(c, 90 - 13, top - 6 + bandh + 7, 2)
+    # icono fijo del canal: lupa, centrada bajo la franja (con gorro en la serie navideña)
+    xmas = getattr(topic, "XMAS", False)
+    gfx.magnifier(c, 90 - 13, top - 6 + bandh + (16 if xmas else 7), 2)
+    if xmas:
+        gfx.santa_hat(c, 90 - 17, top - 6 + bandh + 4, 2)
+        gfx.xmas_garland(c, 2, top - 8)
     out = gfx.CRT(subtle=True).apply(img)
     Image.fromarray(out).save(path, quality=92)
     return path

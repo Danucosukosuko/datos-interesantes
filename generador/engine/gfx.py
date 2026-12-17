@@ -219,6 +219,41 @@ def magnifier(c, x, y, s=2, glass=None):
     c.sprite(["..........", "........#", ".......##", "......##.", ".....##.."], x + 7 * s, y + 7 * s, {"#": PINK}, s)
 
 
+# ---------- serie navideña (temas con XMAS = True) ----------
+XMAS_ON = False     # lo activa render.Video si el tema define XMAS = True
+XMAS_COLS = (PINK, YELLOW, GREEN, SKY2, (255, 150, 80))
+
+
+def xmas_garland(c, b, y=4):
+    """Guirnalda de luces que parpadea al ritmo, de lado a lado."""
+    def sag(x):
+        return y + 7 * math.sin(math.pi * ((x % 60) / 60))
+    for x in range(W):
+        c.rect(x, sag(x), 1, 1, DGREEN)
+    for k in range(13):
+        x = 4 + k * 14.4
+        col = XMAS_COLS[k % 5]
+        on = (k + int(b)) % 2
+        if on:
+            c.disc(x, sag(x) + 3, 6, col, .28)
+        c.rect(x - 1, sag(x) + 1, 3, 4, mix(col, NIGHT, 0 if on else .45))
+
+
+def xmas_snow(c, b, n=40, a=.8):
+    """Nieve suave a pantalla completa (tres profundidades)."""
+    for k in range(n):
+        s = 1 + (k % 3 == 0)
+        x = (k * 37 + math.sin(b * .35 + k) * 5) % W
+        yy = (k * 61 + b * (2.5 + 1.5 * (k % 3))) % H
+        c.rect(x, yy, s, s, CREAM, a)
+
+
+def santa_hat(c, x, y, s=2):
+    """Gorro de Papá Noel para la lupa del canal. (x, y) = esquina superior izquierda."""
+    c.sprite(["......##..", "....####..", "...######o", "..######oo", ".#######..", "oooooooooo", "oooooooooo"],
+             x, y, {"#": (222, 52, 60), "o": CREAM}, s)
+
+
 # ---------- fondo de placa base ----------
 
 def make_board(seed=7):

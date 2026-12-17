@@ -18,6 +18,9 @@ def s_outro(c, l, d, b, h):
         for k in range(24):                          # estrellitas
             x = (k * 53) % 176 + 2; y = (k * 97) % 300 + 6
             c.rect(x, y, 1, 1, gfx.LILAC, a=0.4 + 0.4 * ((k + int(b * 2)) % 2))
+        if gfx.XMAS_ON:
+            gfx.xmas_snow(c, b)
+            gfx.xmas_garland(c, b)
     for k, (txt, col) in enumerate(LINES):
         st = st0 + k * step
         if l >= st:

@@ -20,6 +20,7 @@ class Video:
         global DUR
         audio.set_beats(getattr(topic, "BEATS", 128))
         DUR = audio.duration()
+        gfx.XMAS_ON = audio.XMAS_ON = bool(getattr(topic, "XMAS", False))
         self.short = audio.BEATS < 128          # formato nuevo de 30 s
         self.board = gfx.Board(getattr(topic, "BOARD_SEED", 7))
         self.crt = gfx.CRT(subtle=self.short)

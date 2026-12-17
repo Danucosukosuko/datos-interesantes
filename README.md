@@ -14,3 +14,5 @@ cd generador
 python3 make.py wifi --preview out/preview.png   # hoja de fotogramas
 python3 make.py wifi --render out/wifi.mp4       # vídeo final
 ```
+
+**Serie navideña (18-dic-2026 a 4-ene-2027):** el tema de cada fecha está en «CALENDARIO NAVIDEÑO» de `feedback.md` y manda sobre la lista. Estilo: `XMAS = True` en el tema.

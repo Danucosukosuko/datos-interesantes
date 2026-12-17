@@ -129,6 +129,7 @@ def crash():
 
 # ---------- efectos de sonido (SFX) ----------
 
+XMAS_ON = False   # serie navideña: cascabeles a corcheas sobre la música
 CUSTOM = {}   # sonidos propios de un tema: CUSTOM["nombre"] = (función() -> muestras, ganancia)
 
 
@@ -358,9 +359,21 @@ def compose(seed=1, key=57):
     return mus
 
 
+def sleigh(strong=False):
+    """Cascabel de trineo: parciales agudos inarmónicos con caída rápida."""
+    n = int(0.16 * SR); t = np.arange(n) / SR
+    s = sum(np.sin(2 * np.pi * f * t + k) for k, f in enumerate((4200, 5370, 6150, 7480, 8900))) / 5
+    return (s * np.exp(-t * (22 if strong else 34))).astype(np.float32)
+
+
 def render(sfx_list, path, seed=1, key=57, voice_lines=None, voice_buf=None, duck=None):
     """duck: [(beat0, beat1, ganancia)] tramos en los que la música baja para que se oiga un sonido."""
     mus = compose(seed, key)
+    if XMAS_ON:
+        bells = Track()
+        for e in range(BEATS * 2 - 8):
+            bells.add(e / 2, sleigh(e % 2 == 0), 0.55 if e % 2 == 0 else 0.3)
+        mus = mus + bells.buf[:len(mus)]
     if duck:
         g = np.ones(len(mus), np.float32)
         for b0, b1, k in duck:
