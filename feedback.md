@@ -3,7 +3,7 @@
 Fuente: Metricool (Instagram Reels, @explica.exe). Métricas tomadas en cada ejecución programada.
 Redes enlazadas: Instagram y TikTok.
 
-## Vídeos y métricas (actualizado 2026-12-16)
+## Vídeos y métricas (actualizado 2026-12-18)
 
 ### Instagram
 | Fecha | Tema | Categoría | Voz | Gancho (fotograma 0) | Views | Alcance | Likes | Coment. | Guard. | Compart. | T. medio (s) | View rate (>3 s) |
@@ -24,7 +24,8 @@ Redes enlazadas: Instagram y TikTok.
 | 2026-12-05 | **NUEVO 30 s** ¿Por qué la tostada cae del lado de la mantequilla? (cruzado) | física | no | «¿DE QUÉ LADO CAERÁ?» | **1.319** | **1.171** | 15 | 2 | 0 | 0 | 11,9 (**≈ 40 %** de 30 s) | 62,9 % |
 | 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | sonido | no | «¿SE OYE EL MAR?» | 135 | 123 | 3 | 1 | 0 | 0 | 8,4 (≈ 28 %) | 54,5 % |
 | 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | física | no | «¿SE VAN A EMPAÑAR?» | 115 | 106 | 2 | 1 | 0 | 0 | 4,2 (**≈ 14 %** ⚠️) | 32,7 % |
-| 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | sonido | no | «¿SE VA A DERRAMAR?» | programado 18:00 | | | | | | | |
+| 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | sonido | no | «¿SE VA A DERRAMAR?» | 533 | 435 | 12 | 1 | 0 | 0 | **13,2 (≈ 44 %)** récord | **66,1 %** récord |
+| 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | sonido | no | «¿CRUJIRÁ LA NIEVE?» | programado 17:00 | | | | | | | |
 
 Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seguidores: 3.
 
@@ -32,20 +33,21 @@ Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seg
 | Fecha | Tema | Voz | Views | Likes | Coment. | Compart. |
 |---|---|---|---|---|---|---|
 | 2026-11-02 | ¿Por qué el cielo es azul? (cruzado) | sí | 1 | 1 | 0 | 1 |
-| 2026-11-04 | ¿Cómo sabe el GPS dónde estás? | no | **309** | 4 | 0 | 0 |
-| 2026-11-05 | Nuclear 1 (cruzado) | sí | **512** | 23 | 0 | 0 |
-| 2026-11-06 | Nuclear 2 (cruzado) | sí | 266 | 13 | 0 | 0 |
-| 2026-11-10 | ¿Por qué los gatos caen de pie? | sí | 245 | 5 | 0 | 0 |
-| 2026-11-11 | ¿Por qué la Luna tiene fases? (cruzado) | sí | 247 | 6 | 0 | 0 |
-| 2026-11-14 | ¿Qué son las estrellas fugaces? | no | 264 | 4 | 0 | 0 |
-| 2026-11-17 | ¿Cómo funciona un microondas? | no | 205 | 8 | 0 | 0 |
-| 2026-11-20 | ¿Cómo funciona una inteligencia artificial? | sí | **294** | 6 | 1 | 0 |
-| 2026-11-24 | ¿Qué es una superluna? | no | 276 | 7 | 0 | 0 |
-| 2026-11-29 | **NUEVO 30 s** ¿Por qué la cebolla te hace llorar? (cruzado) | sí | **529** | **36** | 0 | 1 |
+| 2026-11-04 | ¿Cómo sabe el GPS dónde estás? | no | 311 | 4 | 0 | 0 |
+| 2026-11-05 | Nuclear 1 (cruzado) | sí | 526 | 23 | 0 | 0 |
+| 2026-11-06 | Nuclear 2 (cruzado) | sí | 294 | 13 | 0 | 0 |
+| 2026-11-10 | ¿Por qué los gatos caen de pie? | sí | 253 | 6 | 0 | 0 |
+| 2026-11-11 | ¿Por qué la Luna tiene fases? (cruzado) | sí | 315 | 7 | 0 | 0 |
+| 2026-11-14 | ¿Qué son las estrellas fugaces? | no | 273 | 5 | 0 | 0 |
+| 2026-11-17 | ¿Cómo funciona un microondas? | no | 206 | 8 | 0 | 0 |
+| 2026-11-20 | ¿Cómo funciona una inteligencia artificial? | sí | 298 | 6 | 1 | 0 |
+| 2026-11-24 | ¿Qué es una superluna? | no | 279 | 7 | 0 | 0 |
+| 2026-11-29 | **NUEVO 30 s** ¿Por qué la cebolla te hace llorar? (cruzado) | sí | 530 | **36** | 0 | 1 |
 | 2026-12-05 | **NUEVO 30 s** ¿Por qué la tostada cae del lado de la mantequilla? (cruzado) | no | 182 | 11 | 2 | 0 |
-| 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | no | **796** (récord de TikTok) | 15 | 0 | 0 |
-| 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | no | 87 | 1 | 0 | 0 |
-| 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | no | programado 18:00 | | | |
+| 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | no | **798** (récord de TikTok) | 15 | 0 | 0 |
+| 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | no | 234 | 4 | 0 | 0 |
+| 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | no | 212 | 6 | 0 | 0 |
+| 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | no | programado 17:00 | | | |
 
 Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacías, también el 4-dic).
 (Cifras de TikTok actualizadas el 4-dic: Luna 303, GPS 309, nuclear 1 524, nuclear 2 287, IA 296.)
@@ -55,6 +57,16 @@ Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacía
 - **Con voz vs sin voz (Instagram):** con voz (4) 12,8 s y 54,3 % pasan de 3 s; sin voz (3) 8,6 s y 29,8 %. Los 3 sin voz además tenían el gancho viejo: no se puede separar el efecto.
 - **Serie en 2 partes:** la parte 2 retuvo más en Instagram (63,2 % y 13,2 s, el mejor view rate del canal) pero tuvo menos views en las dos redes (130 vs 142; 259 vs 501).
 - **Categorías (Instagram, t. medio):** física 12,4 s (2) · tecnología 9,8 s (4). naturaleza 13,4 s (1, otoño: 2 compartidos).
+
+### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-18 (5 vídeos nuevos con datos)
+| Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas | Botella |
+|---|---|---|---|---|---|---|---|
+| Instagram views | 134 | 451 (mediana 151) | 151 | 1.319 | 135 | 115 | 533 |
+| Instagram % visto | 19 % (11,2 s) | **30 %** (9,1 s) | 26 % | 40 % | 28 % | 14 % | **44 %** |
+| Instagram view rate (>3 s) | 46 % | **54 %** | 53 % | 63 % | 55 % | 33 % | **66 %** |
+| Guardados+compartidos (IG) | ~1 % del alcance | 0 | 0 | 0 | 0 | 0 | 0 |
+| TikTok views | 306 (sin el cielo) | 391 | 530 | 182 | **798** | 234 | 212 |
+Seguidores de Instagram: 3. Las cifras de la botella son de las primeras ~40 h.
 
 ### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-16 (4 vídeos nuevos con datos)
 | Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas |
@@ -90,7 +102,7 @@ Seguidores de Instagram: 3 (sin cambios; Metricool no da seguidores ganados por 
 
 ### Créditos de voz (ElevenLabs)
 Noviembre: 8.986 / 9.500 (quedan 514).
-Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14 y 16-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
+Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14, 16 y 18-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
 
 ## CALENDARIO NAVIDEÑO (decisión de Pablo en el chat, 17-dic-2026) — MANDA SOBRE LA LISTA DE TEMAS
 Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecución hace el tema de SU fecha (si una falla, no se recupera: se sigue con la fecha del día).
@@ -110,6 +122,16 @@ Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecució
 - Después del 4-ene se vuelve a la lista normal, sin XMAS.
 
 ## Conclusiones y decisiones
+
+### 2026-12-18 (ejecución programada)
+- La botella es el vídeo que más se ve: 13,2 s de 30 (44 %) y 66 % pasa de 3 s, con 533 views en Instagram (segunda mejor cifra). El tramo a oscuras con reto no echó a la gente: se mantiene la idea de «experimento con espera».
+- Patrón (5 vídeos, todavía pista): los dos con algo moviéndose hacia un desenlace desde el fotograma 0 (tostada 40 %, botella 44 %) duplican a los que arrancan quietos (gafas 14 %, caracola 28 %).
+- TikTok va por libre: la botella se queda en 212 y la caracola en 798.
+- Siguen 0 guardados/compartidos y 3 seguidores.
+- Hoy empieza la serie navideña: «¿Por qué cruje la nieve al pisarla?». La bota baja desde el fotograma 0; tres pisadas a 0, -5 y -15 grados (nada / cric / ¡CRAAAC!), con la tercera aplazada hasta el segundo 21 para que haya que quedarse. Se oye el dato: cada temperatura suena distinta.
+- Rigor: el origen exacto del crujido está poco estudiado (Scientific American); el vídeo y el texto dicen que es una teoría.
+- Motor: la guirnalda de la portada navideña sube 10 px para no tapar las tildes del título.
+- Instagram + TikTok, sin voz (sin clave de ElevenLabs). Diciembre: 10/20; quedan 5 ejecuciones (hasta 20/20).
 
 ### 2026-12-16 (ejecución programada)
 - Primera comparación con 4 vídeos de 30 s: se ve más parte del vídeo (27 % frente a 19 %) y pasan de 3 s algo más (51 % frente a 46 %), pero la media de views la sube solo la tostada; sin ella, Instagram sigue en ~135.

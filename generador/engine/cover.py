@@ -48,7 +48,7 @@ def render_cover_serie(topic, path):
     gfx.magnifier(c, 90 - 13, top - 6 + bandh + (16 if xmas else 7), 2)
     if xmas:
         gfx.santa_hat(c, 90 - 17, top - 6 + bandh + 4, 2)
-        gfx.xmas_garland(c, 2, top - 8)
+        gfx.xmas_garland(c, 2, top - 18)
     out = gfx.CRT(subtle=True).apply(img)
     Image.fromarray(out).save(path, quality=92)
     return path
