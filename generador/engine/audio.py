@@ -360,31 +360,24 @@ def compose(seed=1, key=57):
 
 
 def sleigh(strong=False, seed=0):
-    """Sacudida de cascabeles de trineo: varios cascabeles metálicos que suenan casi a la vez."""
-    rng = np.random.default_rng(seed)
-    n = int((0.34 if strong else 0.2) * SR); out = np.zeros(n)
-    for _ in range(7 if strong else 4):
-        i = int(rng.uniform(0, 0.035) * SR); t = np.arange(n - i) / SR
-        f = rng.uniform(2500, 3700)
-        for ratio, g in ((1, 1.0), (1.52, .7), (2.13, .5), (2.76, .3)):
-            out[i:] += g * rng.uniform(.6, 1) * np.sin(2 * np.pi * f * ratio * t) * np.exp(-t * (11 if strong else 20) * ratio ** .5)
-    return (out / (np.abs(out).max() + 1e-6)).astype(np.float32)
+    """Sacudida de cascabeles tipo «shh»: ruido agudo y suave, sin notas ni tintineo (entra y sale sin golpe)."""
+    n = int((0.2 if strong else 0.17) * SR); t = np.arange(n) / SR
+    F = np.fft.rfft(np.random.default_rng(seed).normal(0, 1, n)); f = np.fft.rfftfreq(n, 1 / SR)
+    F *= np.exp(-(np.log2(np.maximum(f, 1) / 6500) / 0.55) ** 2)      # banda ancha alrededor de 6,5 kHz
+    x = np.fft.irfft(F, n)
+    x *= np.minimum(1, t / 0.025) * np.exp(-np.maximum(0, t - 0.04) * 22) * np.minimum(1, (t[-1] - t) / 0.02)
+    return (x / (np.sqrt((x ** 2).mean()) * 4 + 1e-9)).astype(np.float32)
 
 
-BELLS_GAIN = 1.1   # volumen de los cascabeles de la serie navideña
+BELLS_GAIN = 0.55   # volumen de los cascabeles de la serie navideña
 
 
 def sleigh_track(duck=None):
-    """Cascabeles de toda la pieza: «chin, chin-chin» + sacudida al empezar y en el cierre.
-    Van aparte de la música: en los tramos de MUSIC_DUCK bajan menos que ella, pero dejan oír el efecto."""
+    """«Shh, shh, shh, shh» a corcheas durante toda la pieza, un poco más fuerte en cada pulso.
+    Va aparte de la música: en los tramos de MUSIC_DUCK baja menos que ella, pero deja oír el efecto."""
     tr = Track()
-    for b in range(BEATS - 3):
-        tr.add(b, sleigh(True, b), 1.0 if b % 2 == 0 else .7)
-        if b % 2:
-            tr.add(b + .5, sleigh(False, 100 + b), .6)
-    for st in (0, BEATS - 6):
-        for k in range(8):
-            tr.add(st + k / 4, sleigh(k % 2 == 0, 200 + k), .5)
+    for e in range(BEATS * 2 - 6):
+        tr.add(e / 2 - .04, sleigh(e % 2 == 0, e), 1.0 if e % 2 == 0 else .7)
     g = np.ones(len(tr.buf), np.float32)
     for b0, b1, k in duck or []:
         g[b2s(b0):b2s(b1)] = k ** .5 if k >= .25 else k

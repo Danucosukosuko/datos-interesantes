@@ -117,7 +117,7 @@ Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecució
 | V 1-ene | ¿Por qué los fuegos artificiales son de colores? (química) | «¿DE QUÉ COLOR SERÁ?» | Cielo de Año Nuevo; cada color, un metal. No explicar cómo se fabrican |
 | L 4-ene | ¿Por qué sube la masa del roscón? (cocina; Reyes) | «¿SUBIRÁ?» | El roscón crece en el horno; desenlace: sale el haba |
 - Estilo: poner `XMAS = True` en el tema (portada con guirnalda y gorro en la lupa, cascabeles en la música y cierre con nieve) y usar en las escenas `gfx.xmas_garland(c, b)`, `gfx.xmas_snow(c, b)` y ambiente navideño (árbol, luces, nieve, regalos).
-- Cascabeles (petición de Pablo en el chat, 19-dic-2026): tienen que oírse claramente en todos los vídeos de la serie. Los pone solos el motor con `XMAS = True`; el volumen es `BELLS_GAIN` en `engine/audio.py`.
+- Cascabeles (petición de Pablo en el chat, 19-dic-2026): tienen que oírse claramente en todos los vídeos de la serie y sonar a «shh, shh, shh, shh» (sacudida suave), no a tintineo metálico. Los pone solos el motor con `XMAS = True`; el volumen es `BELLS_GAIN` en `engine/audio.py`.
 - Texto: una línea navideña y cercana («🎄 Serie de Navidad»). El resto de reglas (datos verificados con WebSearch, 5 hashtags, límites) no cambian.
 - Límite: 8/20 usadas el 17-dic + 6 ejecuciones × 2 redes = 20/20 justas en diciembre.
 - Después del 4-ene se vuelve a la lista normal, sin XMAS.
