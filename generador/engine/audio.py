@@ -359,27 +359,51 @@ def compose(seed=1, key=57):
     return mus
 
 
-def sleigh(strong=False):
-    """Cascabel de trineo: parciales agudos inarmónicos con caída rápida."""
-    n = int(0.16 * SR); t = np.arange(n) / SR
-    s = sum(np.sin(2 * np.pi * f * t + k) for k, f in enumerate((4200, 5370, 6150, 7480, 8900))) / 5
-    return (s * np.exp(-t * (22 if strong else 34))).astype(np.float32)
+def sleigh(strong=False, seed=0):
+    """Sacudida de cascabeles de trineo: varios cascabeles metálicos que suenan casi a la vez."""
+    rng = np.random.default_rng(seed)
+    n = int((0.34 if strong else 0.2) * SR); out = np.zeros(n)
+    for _ in range(7 if strong else 4):
+        i = int(rng.uniform(0, 0.035) * SR); t = np.arange(n - i) / SR
+        f = rng.uniform(2500, 3700)
+        for ratio, g in ((1, 1.0), (1.52, .7), (2.13, .5), (2.76, .3)):
+            out[i:] += g * rng.uniform(.6, 1) * np.sin(2 * np.pi * f * ratio * t) * np.exp(-t * (11 if strong else 20) * ratio ** .5)
+    return (out / (np.abs(out).max() + 1e-6)).astype(np.float32)
+
+
+BELLS_GAIN = 1.1   # volumen de los cascabeles de la serie navideña
+
+
+def sleigh_track(duck=None):
+    """Cascabeles de toda la pieza: «chin, chin-chin» + sacudida al empezar y en el cierre.
+    Van aparte de la música: en los tramos de MUSIC_DUCK bajan menos que ella, pero dejan oír el efecto."""
+    tr = Track()
+    for b in range(BEATS - 3):
+        tr.add(b, sleigh(True, b), 1.0 if b % 2 == 0 else .7)
+        if b % 2:
+            tr.add(b + .5, sleigh(False, 100 + b), .6)
+    for st in (0, BEATS - 6):
+        for k in range(8):
+            tr.add(st + k / 4, sleigh(k % 2 == 0, 200 + k), .5)
+    g = np.ones(len(tr.buf), np.float32)
+    for b0, b1, k in duck or []:
+        g[b2s(b0):b2s(b1)] = k ** .5 if k >= .25 else k
+    w = SR // 8
+    return tr.buf * BELLS_GAIN * np.convolve(np.pad(g, w, "edge"), np.ones(w) / w, "same")[w:-w]
 
 
 def render(sfx_list, path, seed=1, key=57, voice_lines=None, voice_buf=None, duck=None):
     """duck: [(beat0, beat1, ganancia)] tramos en los que la música baja para que se oiga un sonido."""
     mus = compose(seed, key)
-    if XMAS_ON:
-        bells = Track()
-        for e in range(BEATS * 2 - 8):
-            bells.add(e / 2, sleigh(e % 2 == 0), 0.55 if e % 2 == 0 else 0.3)
-        mus = mus + bells.buf[:len(mus)]
     if duck:
         g = np.ones(len(mus), np.float32)
         for b0, b1, k in duck:
             g[b2s(b0):b2s(b1)] = k
         w = SR // 8
         mus = mus * np.convolve(np.pad(g, w, "edge"), np.ones(w) / w, "same")[w:-w]
+    if XMAS_ON:
+        bells = sleigh_track(duck)
+        mus = mus + bells[:len(mus)]
     fx = Track()
     for beat, kind in sfx_list:
         fx.add(beat, sfx(kind), sfx_gain(kind))
