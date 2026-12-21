@@ -3,7 +3,7 @@
 Fuente: Metricool (Instagram Reels, @explica.exe). Métricas tomadas en cada ejecución programada.
 Redes enlazadas: Instagram y TikTok.
 
-## Vídeos y métricas (actualizado 2026-12-18)
+## Vídeos y métricas (actualizado 2026-12-21)
 
 ### Instagram
 | Fecha | Tema | Categoría | Voz | Gancho (fotograma 0) | Views | Alcance | Likes | Coment. | Guard. | Compart. | T. medio (s) | View rate (>3 s) |
@@ -24,8 +24,9 @@ Redes enlazadas: Instagram y TikTok.
 | 2026-12-05 | **NUEVO 30 s** ¿Por qué la tostada cae del lado de la mantequilla? (cruzado) | física | no | «¿DE QUÉ LADO CAERÁ?» | **1.319** | **1.171** | 15 | 2 | 0 | 0 | 11,9 (**≈ 40 %** de 30 s) | 62,9 % |
 | 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | sonido | no | «¿SE OYE EL MAR?» | 135 | 123 | 3 | 1 | 0 | 0 | 8,4 (≈ 28 %) | 54,5 % |
 | 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | física | no | «¿SE VAN A EMPAÑAR?» | 115 | 106 | 2 | 1 | 0 | 0 | 4,2 (**≈ 14 %** ⚠️) | 32,7 % |
-| 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | sonido | no | «¿SE VA A DERRAMAR?» | 533 | 435 | 12 | 1 | 0 | 0 | **13,2 (≈ 44 %)** récord | **66,1 %** récord |
-| 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | sonido | no | «¿CRUJIRÁ LA NIEVE?» | programado 17:00 | | | | | | | |
+| 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | sonido | no | «¿SE VA A DERRAMAR?» | 537 | 436 | 12 | 1 | 0 | 0 | **13,1 (≈ 44 %)** récord | 65,8 % |
+| 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | sonido | no | «¿CRUJIRÁ LA NIEVE?» | **1.205** | **1.056** | 15 | 1 | 1 | 0 | **13,0 (≈ 43 %)** | **70,6 %** récord |
+| 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | matemáticas | no | «¿TE TOCA EL GORDO?» | programado 18:00 | | | | | | | |
 
 Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seguidores: 3.
 
@@ -47,7 +48,8 @@ Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seg
 | 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | no | **798** (récord de TikTok) | 15 | 0 | 0 |
 | 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | no | 234 | 4 | 0 | 0 |
 | 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | no | 212 | 6 | 0 | 0 |
-| 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | no | programado 17:00 | | | |
+| 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | no | publicado; Metricool aún sin datos el 21-dic | | | |
+| 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | no | programado 18:00 | | | |
 
 Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacías, también el 4-dic).
 (Cifras de TikTok actualizadas el 4-dic: Luna 303, GPS 309, nuclear 1 524, nuclear 2 287, IA 296.)
@@ -57,6 +59,16 @@ Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacía
 - **Con voz vs sin voz (Instagram):** con voz (4) 12,8 s y 54,3 % pasan de 3 s; sin voz (3) 8,6 s y 29,8 %. Los 3 sin voz además tenían el gancho viejo: no se puede separar el efecto.
 - **Serie en 2 partes:** la parte 2 retuvo más en Instagram (63,2 % y 13,2 s, el mejor view rate del canal) pero tuvo menos views en las dos redes (130 vs 142; 259 vs 501).
 - **Categorías (Instagram, t. medio):** física 12,4 s (2) · tecnología 9,8 s (4). naturaleza 13,4 s (1, otoño: 2 compartidos).
+
+### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-21 (6 vídeos nuevos con datos en Instagram, 5 en TikTok)
+| Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas | Botella | Nieve |
+|---|---|---|---|---|---|---|---|---|
+| Instagram views | 134 | **577** (mediana 344) | 151 | 1.319 | 135 | 115 | 537 | 1.205 |
+| Instagram % visto | 19 % (11,2 s) | **32 %** (9,7 s) | 26 % | 40 % | 28 % | 14 % | **44 %** | 43 % |
+| Instagram view rate (>3 s) | 46 % | **57 %** | 53 % | 63 % | 55 % | 33 % | 66 % | **71 %** |
+| Guardados+compartidos (IG) | ~1 % del alcance | ~0 (1 guardado) | 0 | 0 | 0 | 0 | 0 | 1 |
+| TikTok views | 306 (sin el cielo) | 391 | 530 | 182 | **798** | 234 | 212 | sin datos |
+Seguidores de Instagram: 3 (sin cambios).
 
 ### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-18 (5 vídeos nuevos con datos)
 | Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas | Botella |
@@ -102,7 +114,7 @@ Seguidores de Instagram: 3 (sin cambios; Metricool no da seguidores ganados por 
 
 ### Créditos de voz (ElevenLabs)
 Noviembre: 8.986 / 9.500 (quedan 514).
-Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14, 16 y 18-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
+Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14, 16, 18 y 21-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
 
 ## CALENDARIO NAVIDEÑO (decisión de Pablo en el chat, 17-dic-2026) — MANDA SOBRE LA LISTA DE TEMAS
 Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecución hace el tema de SU fecha (si una falla, no se recupera: se sigue con la fecha del día).
@@ -123,6 +135,13 @@ Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecució
 - Después del 4-ene se vuelve a la lista normal, sin XMAS.
 
 ## Conclusiones y decisiones
+
+### 2026-12-21 (ejecución programada)
+- La nieve confirma la pista: 1.205 views en Instagram, 13,0 s de 30 (43 %) y 71 % pasa de 3 s (récord). Los tres vídeos que arrancan con algo en movimiento hacia un desenlace (tostada, botella, nieve) se ven un 40-44 %; los tres que arrancan más quietos (cebolla, caracola, gafas), un 14-28 %. Se mantiene como norma: acción en el fotograma 0 y desenlace aplazado.
+- Lo que sigue fallando: 1 guardado, 0 compartidos y 3 seguidores. Las views no se convierten en seguidores.
+- Hoy: «¿Te toca el Gordo?» (matemáticas, víspera del sorteo). Bombo girando desde el fotograma 0, dos esperas (la cara número 16 en el segundo 17 y la bola tapada en el 22) y el dato final. Para participar y compartir: reto de la moneda en casa («¿cuántas caras seguidas sacas tú?»).
+- Solo divulgación: no se anima a jugar ni se enseña ningún número.
+- Instagram + TikTok, sin voz (sin clave de ElevenLabs). Diciembre: 12/20; quedan 4 ejecuciones (hasta 20/20).
 
 ### 2026-12-18 (ejecución programada)
 - La botella es el vídeo que más se ve: 13,2 s de 30 (44 %) y 66 % pasa de 3 s, con 533 views en Instagram (segunda mejor cifra). El tramo a oscuras con reto no echó a la gente: se mantiene la idea de «experimento con espera».
