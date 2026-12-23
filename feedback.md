@@ -148,7 +148,7 @@ Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecució
 
 ## Conclusiones y decisiones
 
-### 2026-12-23 (ejecución programada)
+### 2026-12-23 (ejecución programada) — programado a las 18:00
 - El Gordo se queda a medias: 387 views y 8,9 s de 30 (30 %) en Instagram, por debajo de nieve y botella. Hipótesis: un bombo girando es movimiento, pero no una acción física con desenlace visible (algo que se rompe, cae o suena); y la explicación con números pesa más que un experimento.
 - La nieve se confirma también en TikTok: 740 views (segunda mejor cifra de la red).
 - Sigue sin haber compartidos ni seguidores (3). La Navidad es la mejor ocasión para lo de «envíaselo a…»: hoy se pide en concreto (a quien se come los polvorones).
