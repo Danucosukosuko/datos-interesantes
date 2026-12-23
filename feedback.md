@@ -3,7 +3,7 @@
 Fuente: Metricool (Instagram Reels, @explica.exe). Métricas tomadas en cada ejecución programada.
 Redes enlazadas: Instagram y TikTok.
 
-## Vídeos y métricas (actualizado 2026-12-21)
+## Vídeos y métricas (actualizado 2026-12-23)
 
 ### Instagram
 | Fecha | Tema | Categoría | Voz | Gancho (fotograma 0) | Views | Alcance | Likes | Coment. | Guard. | Compart. | T. medio (s) | View rate (>3 s) |
@@ -26,7 +26,8 @@ Redes enlazadas: Instagram y TikTok.
 | 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | física | no | «¿SE VAN A EMPAÑAR?» | 115 | 106 | 2 | 1 | 0 | 0 | 4,2 (**≈ 14 %** ⚠️) | 32,7 % |
 | 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | sonido | no | «¿SE VA A DERRAMAR?» | 537 | 436 | 12 | 1 | 0 | 0 | **13,1 (≈ 44 %)** récord | 65,8 % |
 | 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | sonido | no | «¿CRUJIRÁ LA NIEVE?» | **1.205** | **1.056** | 15 | 1 | 1 | 0 | **13,0 (≈ 43 %)** | **70,6 %** récord |
-| 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | matemáticas | no | «¿TE TOCA EL GORDO?» | programado 18:00 | | | | | | | |
+| 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | matemáticas | no | «¿TE TOCA EL GORDO?» | 387 | 340 | 6 | 1 | 0 | 0 | 8,9 (≈ 30 %) | 63,2 % |
+| 2026-12-23 | **NUEVO 30 s · NAVIDAD** ¿Por qué el polvorón se deshace en la boca? (cruzado) | cocina | no | «¿SE ROMPERÁ?» | programado | | | | | | | |
 
 Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seguidores: 3.
 
@@ -48,8 +49,9 @@ Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seg
 | 2026-12-13 | **NUEVO 30 s** ¿Por qué suena el mar dentro de una caracola? (cruzado) | no | **798** (récord de TikTok) | 15 | 0 | 0 |
 | 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | no | 234 | 4 | 0 | 0 |
 | 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | no | 212 | 6 | 0 | 0 |
-| 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | no | publicado; Metricool aún sin datos el 21-dic | | | |
-| 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | no | programado 18:00 | | | |
+| 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | no | 740 | 6 | 0 | 0 |
+| 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | no | publicado; Metricool aún sin datos el 23-dic | | | |
+| 2026-12-23 | **NUEVO 30 s · NAVIDAD** ¿Por qué el polvorón se deshace en la boca? (cruzado) | no | programado | | | |
 
 Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacías, también el 4-dic).
 (Cifras de TikTok actualizadas el 4-dic: Luna 303, GPS 309, nuclear 1 524, nuclear 2 287, IA 296.)
@@ -59,6 +61,16 @@ Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacía
 - **Con voz vs sin voz (Instagram):** con voz (4) 12,8 s y 54,3 % pasan de 3 s; sin voz (3) 8,6 s y 29,8 %. Los 3 sin voz además tenían el gancho viejo: no se puede separar el efecto.
 - **Serie en 2 partes:** la parte 2 retuvo más en Instagram (63,2 % y 13,2 s, el mejor view rate del canal) pero tuvo menos views en las dos redes (130 vs 142; 259 vs 501).
 - **Categorías (Instagram, t. medio):** física 12,4 s (2) · tecnología 9,8 s (4). naturaleza 13,4 s (1, otoño: 2 compartidos).
+
+### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-23 (7 vídeos nuevos con datos en Instagram, 6 en TikTok)
+| Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas | Botella | Nieve | Gordo |
+|---|---|---|---|---|---|---|---|---|---|
+| Instagram views | 134 | **550** (mediana 387) | 151 | 1.319 | 135 | 115 | 537 | 1.209 | 387 |
+| Instagram % visto | 19 % (11,2 s) | **32 %** (9,6 s) | 26 % | 40 % | 28 % | 14 % | **44 %** | 43 % | 30 % |
+| Instagram view rate (>3 s) | 46 % | **58 %** | 53 % | 63 % | 55 % | 33 % | 66 % | **70 %** | 63 % |
+| Guardados+compartidos (IG) | ~1 % del alcance | ~0 (1 guardado) | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| TikTok views | 306 (sin el cielo) | **451** | 530 | 183 | **799** | 236 | 215 | 740 | sin datos |
+Seguidores de Instagram: 3 (sin cambios). Las cifras del Gordo son de las primeras ~40 h.
 
 ### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-21 (6 vídeos nuevos con datos en Instagram, 5 en TikTok)
 | Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas | Botella | Nieve |
@@ -114,7 +126,7 @@ Seguidores de Instagram: 3 (sin cambios; Metricool no da seguidores ganados por 
 
 ### Créditos de voz (ElevenLabs)
 Noviembre: 8.986 / 9.500 (quedan 514).
-Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14, 16, 18 y 21-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
+Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14, 16, 18, 21 y 23-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
 
 ## CALENDARIO NAVIDEÑO (decisión de Pablo en el chat, 17-dic-2026) — MANDA SOBRE LA LISTA DE TEMAS
 Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecución hace el tema de SU fecha (si una falla, no se recupera: se sigue con la fecha del día).
@@ -135,6 +147,14 @@ Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecució
 - Después del 4-ene se vuelve a la lista normal, sin XMAS.
 
 ## Conclusiones y decisiones
+
+### 2026-12-23 (ejecución programada)
+- El Gordo se queda a medias: 387 views y 8,9 s de 30 (30 %) en Instagram, por debajo de nieve y botella. Hipótesis: un bombo girando es movimiento, pero no una acción física con desenlace visible (algo que se rompe, cae o suena); y la explicación con números pesa más que un experimento.
+- La nieve se confirma también en TikTok: 740 views (segunda mejor cifra de la red).
+- Sigue sin haber compartidos ni seguidores (3). La Navidad es la mejor ocasión para lo de «envíaselo a…»: hoy se pide en concreto (a quien se come los polvorones).
+- Hoy: «¿Por qué el polvorón se deshace en la boca?». Vuelta al experimento físico: el pulgar aprieta desde el fotograma 0, grietas que suenan como notas que suben, ¡puf! en el segundo 4,5; dentro, pan (gluten elástico, ¡boing!) contra polvorón (manteca, se suelta grano a grano); y segundo intento aplazado: apretado envuelto, cuenta atrás… ¡aguanta! hasta el mordisco. Remate: «polvorón viene de polvo».
+- Rigor: el mecanismo (la grasa recubre la harina y frena el gluten) está en IFST y Wikipedia para masas «cortas»; apretarlo antes de abrirlo se cuenta como costumbre, no como regla.
+- Instagram + TikTok, sin voz (sin clave de ElevenLabs). Diciembre: 14/20; quedan 3 ejecuciones (hasta 20/20).
 
 ### 2026-12-21 (ejecución programada)
 - La nieve confirma la pista: 1.205 views en Instagram, 13,0 s de 30 (43 %) y 71 % pasa de 3 s (récord). Los tres vídeos que arrancan con algo en movimiento hacia un desenlace (tostada, botella, nieve) se ven un 40-44 %; los tres que arrancan más quietos (cebolla, caracola, gafas), un 14-28 %. Se mantiene como norma: acción en el fotograma 0 y desenlace aplazado.
