@@ -3,7 +3,7 @@
 Fuente: Metricool (Instagram Reels, @explica.exe). Métricas tomadas en cada ejecución programada.
 Redes enlazadas: Instagram y TikTok.
 
-## Vídeos y métricas (actualizado 2026-12-23)
+## Vídeos y métricas (actualizado 2026-12-25)
 
 ### Instagram
 | Fecha | Tema | Categoría | Voz | Gancho (fotograma 0) | Views | Alcance | Likes | Coment. | Guard. | Compart. | T. medio (s) | View rate (>3 s) |
@@ -27,7 +27,8 @@ Redes enlazadas: Instagram y TikTok.
 | 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | sonido | no | «¿SE VA A DERRAMAR?» | 537 | 436 | 12 | 1 | 0 | 0 | **13,1 (≈ 44 %)** récord | 65,8 % |
 | 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | sonido | no | «¿CRUJIRÁ LA NIEVE?» | **1.205** | **1.056** | 15 | 1 | 1 | 0 | **13,0 (≈ 43 %)** | **70,6 %** récord |
 | 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | matemáticas | no | «¿TE TOCA EL GORDO?» | 387 | 340 | 6 | 1 | 0 | 0 | 8,9 (≈ 30 %) | 63,2 % |
-| 2026-12-23 | **NUEVO 30 s · NAVIDAD** ¿Por qué el polvorón se deshace en la boca? (cruzado) | cocina | no | «¿SE ROMPERÁ?» | programado | | | | | | | |
+| 2026-12-23 | **NUEVO 30 s · NAVIDAD** ¿Por qué el polvorón se deshace en la boca? (cruzado) | cocina | no | «¿SE ROMPERÁ?» | 137 | 120 | 2 | 1 | 0 | 0 | 7,8 (≈ 26 %) | 55,6 % |
+| 2026-12-25 | **NUEVO 30 s · NAVIDAD** ¿Por qué se funde una bombilla del árbol y se apagan todas? (cruzado) | tecnología | no | «¿SE APAGARÁN TODAS?» | programado 17:00 | | | | | | | |
 
 Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seguidores: 3.
 
@@ -50,8 +51,9 @@ Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seg
 | 2026-12-14 | **NUEVO 30 s** ¿Por qué se empañan las gafas al entrar en casa? (cruzado) | no | 234 | 4 | 0 | 0 |
 | 2026-12-16 | **NUEVO 30 s** ¿Por qué el agua suena más aguda al llenar una botella? (cruzado) | no | 212 | 6 | 0 | 0 |
 | 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | no | 740 | 6 | 0 | 0 |
-| 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | no | publicado; Metricool aún sin datos el 23-dic | | | |
-| 2026-12-23 | **NUEVO 30 s · NAVIDAD** ¿Por qué el polvorón se deshace en la boca? (cruzado) | no | programado | | | |
+| 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | no | Metricool lo muestra con 0 views el 25-dic (¿sin sincronizar?) | 0 | 0 | 0 |
+| 2026-12-23 | **NUEVO 30 s · NAVIDAD** ¿Por qué el polvorón se deshace en la boca? (cruzado) | no | aún no aparece en Metricool el 25-dic | | | |
+| 2026-12-25 | **NUEVO 30 s · NAVIDAD** ¿Por qué se funde una bombilla del árbol y se apagan todas? (cruzado) | no | programado 17:00 | | | |
 
 Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacías, también el 4-dic).
 (Cifras de TikTok actualizadas el 4-dic: Luna 303, GPS 309, nuclear 1 524, nuclear 2 287, IA 296.)
@@ -61,6 +63,16 @@ Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacía
 - **Con voz vs sin voz (Instagram):** con voz (4) 12,8 s y 54,3 % pasan de 3 s; sin voz (3) 8,6 s y 29,8 %. Los 3 sin voz además tenían el gancho viejo: no se puede separar el efecto.
 - **Serie en 2 partes:** la parte 2 retuvo más en Instagram (63,2 % y 13,2 s, el mejor view rate del canal) pero tuvo menos views en las dos redes (130 vs 142; 259 vs 501).
 - **Categorías (Instagram, t. medio):** física 12,4 s (2) · tecnología 9,8 s (4). naturaleza 13,4 s (1, otoño: 2 compartidos).
+
+### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-25 (8 vídeos nuevos con datos en Instagram, 6 en TikTok)
+| Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas | Botella | Nieve | Gordo | Polvorón |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Instagram views | 134 | **499** (mediana 269) | 151 | 1.319 | 136 | 115 | 537 | 1.209 | 387 | 137 |
+| Instagram % visto | 19 % (11,2 s) | **31 %** (9,4 s) | 26 % | 40 % | 29 % | 14 % | **44 %** | 43 % | 30 % | 26 % |
+| Instagram view rate (>3 s) | 46 % | **57 %** | 53 % | 63 % | 55 % | 33 % | 66 % | **70 %** | 63 % | 56 % |
+| Guardados+compartidos (IG) | ~1 % del alcance | ~0 (1 guardado) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| TikTok views | 306 (sin el cielo) | **450** (sin el Gordo) | 530 | 183 | **799** | 236 | 215 | 740 | 0 ⚠️ | sin datos |
+Seguidores de Instagram: 3 (sin cambios). Las cifras del polvorón son de las primeras ~40 h.
 
 ### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-23 (7 vídeos nuevos con datos en Instagram, 6 en TikTok)
 | Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas | Botella | Nieve | Gordo |
@@ -126,7 +138,7 @@ Seguidores de Instagram: 3 (sin cambios; Metricool no da seguidores ganados por 
 
 ### Créditos de voz (ElevenLabs)
 Noviembre: 8.986 / 9.500 (quedan 514).
-Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14, 16, 18, 21 y 23-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
+Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14, 16, 18, 21, 23 y 25-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
 
 ## CALENDARIO NAVIDEÑO (decisión de Pablo en el chat, 17-dic-2026) — MANDA SOBRE LA LISTA DE TEMAS
 Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecución hace el tema de SU fecha (si una falla, no se recupera: se sigue con la fecha del día).
@@ -147,6 +159,14 @@ Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecució
 - Después del 4-ene se vuelve a la lista normal, sin XMAS.
 
 ## Conclusiones y decisiones
+
+### 2026-12-25 (ejecución programada) — programado a las 17:00
+- El polvorón se queda bajo: 137 views y 7,8 s de 30 (26 %) en Instagram, como la cebolla y la caracola. Con el Gordo (30 %), ya son dos seguidos por debajo de los tres buenos (tostada, botella, nieve: 40-44 %). Hipótesis: los tres buenos son UNA escena continua con un experimento que se repite y un desenlace aplazado; Gordo y polvorón cortan a mitad del vídeo a una explicación (números o un esquema por dentro) y ahí se va la gente.
+- TikTok: el Gordo aparece con 0 views en Metricool (raro: probablemente sin sincronizar; revisar el 28-dic) y el polvorón aún no aparece.
+- Sigue sin haber compartidos ni seguidores (3).
+- Hoy: «¿Por qué se funde una bombilla del árbol y se apagan todas?» (del calendario navideño). Para aplicar lo aprendido: el parpadeo empieza en el fotograma 0 y va acelerando (cada parpadeo, una nota más aguda) hasta el ¡clac! del segundo 5; el esquema «un solo camino» dura solo 6 s; vuelve a la escena del salón con la lupa del canal buscando la culpable (suspense); vuelve la luz con «Jingle Bells» (1857, dominio público) nota a nota; y giro final: con el atajo de las bombillas modernas siguen encendidas… pero si quitas una, ¡se apagan todas!
+- Rigor: series y derivador según HowStuffWorks y Energy.gov; lo de los LED (suelen fallar en cortocircuito) solo en el texto.
+- Instagram + TikTok, sin voz (sin clave de ElevenLabs). Diciembre: 16/20; quedan 2 ejecuciones (hasta 20/20).
 
 ### 2026-12-23 (ejecución programada) — programado a las 18:00
 - El Gordo se queda a medias: 387 views y 8,9 s de 30 (30 %) en Instagram, por debajo de nieve y botella. Hipótesis: un bombo girando es movimiento, pero no una acción física con desenlace visible (algo que se rompe, cae o suena); y la explicación con números pesa más que un experimento.
