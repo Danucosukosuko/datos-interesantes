@@ -3,7 +3,7 @@
 Fuente: Metricool (Instagram Reels, @explica.exe). Métricas tomadas en cada ejecución programada.
 Redes enlazadas: Instagram y TikTok.
 
-## Vídeos y métricas (actualizado 2026-12-30)
+## Vídeos y métricas (actualizado 2027-01-01)
 
 ### Instagram
 | Fecha | Tema | Categoría | Voz | Gancho (fotograma 0) | Views | Alcance | Likes | Coment. | Guard. | Compart. | T. medio (s) | View rate (>3 s) |
@@ -30,7 +30,8 @@ Redes enlazadas: Instagram y TikTok.
 | 2026-12-23 | **NUEVO 30 s · NAVIDAD** ¿Por qué el polvorón se deshace en la boca? (cruzado) | cocina | no | «¿SE ROMPERÁ?» | 139 | 121 | 2 | 1 | 0 | 0 | 7,6 (≈ 25 %) | 55,9 % |
 | 2026-12-25 | **NUEVO 30 s · NAVIDAD** ¿Por qué se funde una bombilla del árbol y se apagan todas? (cruzado) | tecnología | no | «¿SE APAGARÁN TODAS?» | 181 | 156 | 3 | 1 | 0 | 0 | 9,7 (≈ 32 %) | 62,3 % |
 | 2026-12-28 | **NUEVO 30 s · NAVIDAD** ¿Por qué se pone roja la nariz con el frío? (cruzado) | cuerpo humano | no | «¿SE PONDRÁ ROJA?» | 117 | 109 | 3 | 1 | 0 | 0 | 9,8 (≈ 33 %) | 59,8 % |
-| 2026-12-30 | **NUEVO 30 s · NAVIDAD** ¿Por qué las burbujas del cava suben en fila? (cruzado) | cocina | no | «¿DE DÓNDE SALEN?» | programado 18:00 | | | | | | | |
+| 2026-12-30 | **NUEVO 30 s · NAVIDAD** ¿Por qué las burbujas del cava suben en fila? (cruzado) | cocina | no | «¿DE DÓNDE SALEN?» | 115 | 101 | 3 | 1 | 1 | 0 | 5,8 (**≈ 19 %** ⚠️) | 42,2 % |
+| 2027-01-01 | **NUEVO 30 s · NAVIDAD** ¿Por qué los fuegos artificiales son de colores? (cruzado) | química | no | «¿DE QUÉ COLOR SERÁ?» | programado 17:00 | | | | | | | |
 
 Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seguidores: 3.
 
@@ -55,9 +56,10 @@ Media Instagram (7): 166 views · 141 alcance · 11,0 s · 43,8 % view rate. Seg
 | 2026-12-18 | **NUEVO 30 s · NAVIDAD** ¿Por qué cruje la nieve al pisarla? (cruzado) | no | 740 | 6 | 0 | 0 |
 | 2026-12-21 | **NUEVO 30 s · NAVIDAD** ¿Qué probabilidad hay de que te toque el Gordo? (cruzado) | no | 0 en Metricool también el 28-dic (1 like: ¿TikTok lo frenó por el tema de lotería?) | 1 | 0 | 0 |
 | 2026-12-23 | **NUEVO 30 s · NAVIDAD** ¿Por qué el polvorón se deshace en la boca? (cruzado) | no | **729** | 11 | 0 | 0 |
-| 2026-12-25 | **NUEVO 30 s · NAVIDAD** ¿Por qué se funde una bombilla del árbol y se apagan todas? (cruzado) | no | 253 | 0 | 0 | 0 |
-| 2026-12-28 | **NUEVO 30 s · NAVIDAD** ¿Por qué se pone roja la nariz con el frío? (cruzado) | no | sin datos aún en Metricool (30-dic) | | | |
-| 2026-12-30 | **NUEVO 30 s · NAVIDAD** ¿Por qué las burbujas del cava suben en fila? (cruzado) | no | programado 18:00 | | | |
+| 2026-12-25 | **NUEVO 30 s · NAVIDAD** ¿Por qué se funde una bombilla del árbol y se apagan todas? (cruzado) | no | **705** | 5 | 0 | 0 |
+| 2026-12-28 | **NUEVO 30 s · NAVIDAD** ¿Por qué se pone roja la nariz con el frío? (cruzado) | no | **698** | 5 | 0 | 0 |
+| 2026-12-30 | **NUEVO 30 s · NAVIDAD** ¿Por qué las burbujas del cava suben en fila? (cruzado) | no | 262 | 4 | 0 | 0 |
+| 2027-01-01 | **NUEVO 30 s · NAVIDAD** ¿Por qué los fuegos artificiales son de colores? (cruzado) | no | programado 17:00 | | | |
 
 Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacías, también el 4-dic).
 (Cifras de TikTok actualizadas el 4-dic: Luna 303, GPS 309, nuclear 1 524, nuclear 2 287, IA 296.)
@@ -67,6 +69,16 @@ Metricool no da aún tiempo medio ni % visto completo de TikTok (columnas vacía
 - **Con voz vs sin voz (Instagram):** con voz (4) 12,8 s y 54,3 % pasan de 3 s; sin voz (3) 8,6 s y 29,8 %. Los 3 sin voz además tenían el gancho viejo: no se puede separar el efecto.
 - **Serie en 2 partes:** la parte 2 retuvo más en Instagram (63,2 % y 13,2 s, el mejor view rate del canal) pero tuvo menos views en las dos redes (130 vs 142; 259 vs 501).
 - **Categorías (Instagram, t. medio):** física 12,4 s (2) · tecnología 9,8 s (4). naturaleza 13,4 s (1, otoño: 2 compartidos).
+
+### Formato antiguo (60 s) vs nuevo (30 s) — 2027-01-01 (11 vídeos nuevos con datos en Instagram, 10 en TikTok sin contar el Gordo)
+| Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas | Botella | Nieve | Gordo | Polvorón | Bombillas | Nariz | Cava |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Instagram views | 134 | **401** (mediana 151) | 152 | 1.319 | 136 | 115 | 537 | 1.209 | 387 | 139 | 181 | 117 | 115 |
+| Instagram % visto | 19 % (11,2 s) | **31 %** (9,1 s) | 25 % | 40 % | 29 % | 14 % | **44 %** | 43 % | 30 % | 25 % | 32 % | 33 % | 19 % |
+| Instagram view rate (>3 s) | 46 % | **57 %** | 53 % | 63 % | 55 % | 33 % | 66 % | **70 %** | 63 % | 56 % | 62 % | 60 % | 42 % |
+| Guardados+compartidos (IG) | ~1 % del alcance | ~0,1 % (2 guardados) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
+| TikTok views | 306 (sin el cielo) | **509** (sin el Gordo) | 530 | 185 | **802** | 236 | 217 | 741 | 0 ⚠️ | 733 | 705 | 698 | 262 (~40 h) |
+Seguidores de Instagram: 3 (ganados 0). TikTok sigue sin dar tiempo medio ni % visto completo en Metricool.
 
 ### Formato antiguo (60 s) vs nuevo (30 s) — 2026-12-30 (10 vídeos nuevos con datos en Instagram, 8 en TikTok)
 | Red | Antiguo (media) | Nuevo (media) | Cebolla | Tostada | Caracola | Gafas | Botella | Nieve | Gordo | Polvorón | Bombillas | Nariz |
@@ -163,6 +175,7 @@ Seguidores de Instagram: 3 (sin cambios; Metricool no da seguidores ganados por 
 ### Créditos de voz (ElevenLabs)
 Noviembre: 8.986 / 9.500 (quedan 514).
 Diciembre: 0 / 9.500 gastados (las ejecuciones del 4, 11, 14, 16, 18, 21, 23, 25, 28 y 30-dic no tuvieron clave ELEVENLABS_API_KEY en el entorno).
+Enero: 0 / 9.500 (el 1-ene tampoco había clave).
 
 ## CALENDARIO NAVIDEÑO (decisión de Pablo en el chat, 17-dic-2026) — MANDA SOBRE LA LISTA DE TEMAS
 Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecución hace el tema de SU fecha (si una falla, no se recupera: se sigue con la fecha del día).
@@ -183,6 +196,14 @@ Del 18-dic al 4-ene todos los vídeos son de una serie navideña. Cada ejecució
 - Después del 4-ene se vuelve a la lista normal, sin XMAS.
 
 ## Conclusiones y decisiones
+
+### 2027-01-01 (ejecución programada) — programado a las 17:00
+- Cava (30-dic): el peor del formato nuevo en Instagram junto a las gafas: 115 views, 5,8 s de 30 (19 %) y solo 42 % pasa de 3 s. Arrancaba con una copa quieta y el misterio estaba en algo microscópico que no se ve: otra vez, lo quieto y lo invisible retienen poco. En TikTok, 262 a las ~40 h.
+- TikTok mejora con la serie: bombillas 705 y nariz 698 (antes 253 y sin datos). Media del formato nuevo en TikTok: 509 views (antiguo 306). Instagram: media 401 (mediana 151), 31 % del vídeo visto (antiguo 19 %).
+- Con 11 vídeos nuevos, la regla se confirma: los que más se ven (tostada, botella, nieve: 40-44 %) tienen acción grande y visible desde el fotograma 0 y un desenlace que se ve. Compartidos y guardados siguen casi a cero: hay que buscar temas de «esto le pasa a todo el mundo» y un final que dé ganas de enviarlo.
+- Hoy (calendario navideño): «¿Por qué los fuegos artificiales son de colores?» (química). Aplicado: el fotograma 0 ya tiene dos palmeras de colores y un cohete subiendo; cada estallido es una nota; cuatro colores seguidos (estroncio, bario, sodio, calcio) en los primeros 9 s; átomo con el electrón que salta y suelta luz (nota más aguda cuanto más salto); suspense final con el azul: el primero se vuelve blanco y el segundo sube con redoble hasta el ¡azul! en el segundo 24,5.
+- Instagram + TikTok, sin voz (sin clave de ElevenLabs). Enero: 2/20 con este; quedan 12 ejecuciones (L-X-V) → 14/20 si todas van a las dos redes.
+- El 4-ene cierra la serie (roscón); después, vuelta a la lista normal sin XMAS.
 
 ### 2026-12-30 (ejecución programada) — programado a las 18:00
 - Nariz (28-dic): 117 views y 9,8 s de 30 (33 %) en Instagram, 60 % pasa de 3 s: retención en la media del formato nuevo, pero pocas views (alcance de la cuenta casi nulo entre fiestas). TikTok aún sin datos.
